@@ -16,6 +16,8 @@ App/rsconnect/
 # --- Raw / Large Data Files ---
 # ACS microdata (large, sensitive, not for version control)
 Data/ACS/
+# QCEW county CSVs (~130 files)
+Data/QCEW/
 
 # --- OS & Editor Junk ---
 .DS_Store
