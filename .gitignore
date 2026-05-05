@@ -1,0 +1,27 @@
+# ============================================================
+# Pittsburgh Tech Council — .gitignore
+# ============================================================
+
+# --- R / RStudio ---
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj.user
+.Renviron
+
+# --- Generated App Artifacts (built by build_app_data.R) ---
+App/*.rds
+App/rsconnect/
+
+# --- OS & Editor Junk ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# --- Sensitive / Secrets ---
+.Renviron
+secrets.R
+*_secret*
+*_key*

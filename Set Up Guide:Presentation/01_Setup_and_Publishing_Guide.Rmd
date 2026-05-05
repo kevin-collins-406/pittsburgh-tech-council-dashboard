@@ -1,0 +1,489 @@
+---
+title: "SW PA Tech Workforce — Setup & Publishing Guide"
+author: "Kevin Collins"
+date: "2026-04-27"
+output:
+  word_document: default
+  html_document: default
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+# SW PA Tech Workforce Dashboard — Setup & Publishing Guide
+
+This guide walks the Pittsburgh Technology Council through every step
+needed to run and publish the SW PA Tech Workforce dashboard. It
+assumes **no prior experience with R, RStudio, or shinyapps.io**.
+
+The workflow has seven steps:
+
+1. Unzip the project folder
+2. Install R, RStudio, and create a Posit account
+3. Create the `.Rproj` anchor file
+4. Run the build script and test the app
+5. Link your shinyapps.io account and publish
+6. Updating with new data (recurring workflow)
+7. Troubleshooting
+
+---
+
+## Files sent
+
+The project is delivered as a single zip file containing everything
+needed for the first run. After unzipping, you should have this
+folder structure:
+
+```
+Pittsburgh Tech Council/
+├── App/
+│   └── app.R
+├── Data/
+│   ├── ACS/
+│   │   └── usa_00005.csv
+│   ├── Crosswalks/
+│   │   ├── County_PUMA_Crosswalk.csv
+│   │   ├── PUMA2010_PUMA2020_crosswalk.csv
+│   │   └── occsoc_crosswalk_2000_onward_with_code_descriptions.csv
+│   └── QCEW/
+│       ├── 2015_annual_42003_Allegheny_County__Pennsylvania.csv
+│       ├── ...
+│       └── 2024_annual_42129_Westmoreland_County__Pennsylvania.csv
+├── Guides/
+│   └── 01_Setup_and_Publishing_Guide.pdf
+├── Scripts/
+│   └── build_app_data.R
+└── README.md
+```
+
+If anything is missing, contact Kevin (kacollinspitt@gmail.com)
+before continuing.
+
+---
+
+# Step 1 — Unzip the project folder
+
+1. Save the zip file to a memorable location (Documents is fine)
+2. Double-click the zip to extract it
+3. Confirm the resulting folder is named exactly **`Pittsburgh Tech
+   Council`** and that it contains the structure shown above
+
+> **Don't rename or move any of the subfolders.** The script looks for
+> `Data/ACS`, `Data/QCEW`, etc. by exact name and capitalization.
+
+---
+
+# Step 2 — Install R, RStudio, and create a Posit account
+
+## Install R
+
+R is the programming language the dashboard is built in.
+
+1. Go to **https://cran.r-project.org/**
+2. Click the link for your operating system at the top:
+   - **Mac:** click "Download R for macOS" → click the most recent
+     `.pkg` file (e.g., `R-4.5.0-arm64.pkg` for Apple Silicon Macs, or
+     `R-4.5.0-x86_64.pkg` for older Intel Macs)
+   - **Windows:** click "Download R for Windows" → "base" →
+     "Download R 4.X.X for Windows"
+3. Run the installer. Accept all defaults
+
+You won't open R directly — RStudio is what you'll actually use.
+
+## Install RStudio
+
+RStudio is the most user-friendly R editor. It's free.
+
+1. Go to **https://posit.co/download/rstudio-desktop/**
+2. Skip step 1 on the page (you already installed R)
+3. Under step 2, click the big blue **"Download RStudio Desktop"**
+   button. The site auto-detects your operating system
+4. Run the installer. Accept all defaults
+
+## Create a Posit / shinyapps.io account
+
+shinyapps.io is the hosting service for Shiny dashboards. It's run by
+Posit (the same company that makes RStudio).
+
+1. Go to **https://www.shinyapps.io/**
+2. Click **"Sign Up"** in the top-right
+3. Sign up with a council email address. Choose the plan that fits
+   your usage — the free tier is enough to host the dashboard with a
+   25 hour a month usage limit, and 1 web instance at a time. More
+   usage and more instances are possible at higher tier plans
+4. After signing up, you'll be taken to a dashboard. Pick an account
+   name when prompted (this becomes part of the public URL of your
+   app, e.g., `pittsburghtechcouncil.shinyapps.io/SWPA_Tech_Workforce`)
+
+You'll connect this account to RStudio in Step 5. For now, just have
+the account created.
+
+## Install the required R packages
+
+Packages are add-ons that R needs. The dashboard uses several. You
+only have to install them once.
+
+1. Open RStudio
+2. Look for the **Console** pane (usually bottom-left, with a `>`
+   prompt)
+3. Click in the console, paste this line, and press Enter:
+
+   ```r
+   install.packages(c("tidyverse", "zoo", "here", "shiny", "plotly", "bslib", "rsconnect"))
+   ```
+
+4. R will download and install everything. This takes 2–5 minutes.
+   You'll see a lot of text scroll past, which is normal
+5. When the `>` prompt comes back at the bottom of the console,
+   everything has been installed. Ignore any warnings about packages
+   being "built under R version X.X.X" — those are harmless
+
+---
+
+# Step 3 — Create the `.Rproj` anchor file
+
+The build script uses your project root as a reference point to find
+all data files. R identifies the root by looking for a file ending in
+`.Rproj`. Without it, the script will fail with "cannot open file"
+errors.
+
+You only need to do this once.
+
+1. In RStudio, from the menu bar: **File → New Project → Existing
+   Directory**
+2. Click **Browse**, navigate to your `Pittsburgh Tech Council`
+   folder, and click **Open**. Make sure the path shown is the
+   top-level folder, not one of the subfolders inside it
+3. Click **Create Project**
+
+RStudio will create a file named `Pittsburgh Tech Council.Rproj` in
+your top-level folder and reload the session with the project loaded.
+You'll know it worked when the top banner of RStudio shows
+"Pittsburgh Tech Council" as the active project.
+
+> **From now on, always open the project by double-clicking the
+> `Pittsburgh Tech Council.Rproj` file** — not by opening RStudio
+> first and then opening individual scripts. This is the best way to
+> avoid file-path errors.
+
+Your final folder should now look like this:
+
+```
+Pittsburgh Tech Council/
+├── App/
+│   └── app.R
+├── Data/
+│   ├── ACS/
+│   │   └── usa_00005.csv
+│   ├── Crosswalks/
+│   │   ├── County_PUMA_Crosswalk.csv
+│   │   ├── PUMA2010_PUMA2020_crosswalk.csv
+│   │   └── occsoc_crosswalk_2000_onward_with_code_descriptions.csv
+│   └── QCEW/
+│       └── (~130 county CSVs)
+├── Guides/
+│   └── 01_Setup_and_Publishing_Guide.pdf
+├── Scripts/
+│   └── build_app_data.R
+├── Pittsburgh Tech Council.Rproj
+└── README.md
+```
+
+---
+
+# Step 4 — Run the build script and test the app
+
+## Build the app data
+
+This runs the script that turns raw data files into the format the
+dashboard expects.
+
+1. In RStudio's **Files pane** (bottom-right), click into the
+   `Scripts/` folder
+2. Click **`build_app_data.R`** to open it in the editor
+3. Click the **Source** button at the top of the editor (or press
+   `Cmd+Shift+S` on Mac / `Ctrl+Shift+S` on Windows)
+4. Watch the console. It will print messages as it works. After 1–3
+   minutes, you should see:
+
+   ```
+   Build complete. Open App/app.R and click Publish to refresh the dashboard.
+   ```
+
+If you see an error instead, see **Step 7 — Troubleshooting**.
+
+## Test the app locally
+
+Before sending the dashboard to the internet, run it on your own
+machine to make sure it works.
+
+1. In the Files pane, click into the `App/` folder
+2. Click **`app.R`** to open it
+3. Click the **Run App** button at the top of the editor (it has a
+   green play-icon)
+4. The dashboard will open in a new window. Click around to confirm
+   everything looks right
+5. When done, close the window. Back in RStudio, click the red
+   **Stop** sign in the console to fully quit the app
+
+---
+
+# Step 5 — Link your shinyapps.io account and publish
+
+## Connect RStudio to your shinyapps.io account
+
+To publish the app to a publicly accessible URL, shinyapps.io and
+RStudio must be linked. This is a one-time setup.
+
+1. Log in to **https://www.shinyapps.io/**
+2. Click your name (top-right) → **Account** → **Tokens**
+3. Click the green **+ Add Token** button (or use the existing one if
+   present)
+4. Click **Show** next to the token, then click **Copy to clipboard**.
+   The text starts with `rsconnect::setAccountInfo(...)`
+5. Switch to RStudio. Paste the entire copied line into the **Console**
+   and press Enter
+6. You should see no error — that means RStudio is now linked to your
+   account
+
+## Publish the app
+
+1. In RStudio, make sure `App/app.R` is open in the editor
+2. In the top-right of the editor, click the small blue **Publish**
+   button (icon: a circle with an upward arrow). If you don't see it,
+   go to **File → Publish**
+3. A dialog opens listing the files in the `App/` folder. Make sure
+   every file in `App/` is checked. That's `app.R` plus all seven
+   `.rds` files:
+   - `app.R`
+   - `data_sw_pa.rds`
+   - `qcew_county.rds`
+   - `overall_salary.rds`
+   - `industry_list.rds`
+   - `tech_density_smooth.rds`
+   - `salary_by_industry_smooth.rds`
+   - `tech_estimates.rds`
+
+   **Do not check** anything from `Data/`, `Scripts/`, or `Guides/` —
+   those are for the build process, not for hosting
+4. Under "Publish From Account," select your shinyapps.io account
+5. Under "Title," enter something descriptive like
+   `SWPA_Tech_Workforce`. This becomes the end of the URL
+6. Click **Publish**
+
+RStudio will upload the files. This takes a few minutes. When done,
+your default browser will open the live dashboard.
+
+Save the public URL.
+
+---
+
+# Step 6 — Updating with new data (recurring workflow)
+
+Use this workflow whenever new BLS QCEW or IPUMS ACS data is released
+and you want to update the dashboard.
+
+## Get the new data
+
+### New QCEW year released (each spring)
+
+1. Go to **https://www.bls.gov/cew/downloadable-data-files.htm**
+2. Find the new year's row in the "NAICS-Based Data Files" table
+3. Click **"CSVs By Area"** in the Annual column to download the zip
+4. Extract the zip. From the extracted folder, copy these 13 county
+   files into `Data/QCEW/`:
+
+   | FIPS  | County |
+   |-------|--------|
+   | 42003 | Allegheny |
+   | 42005 | Armstrong |
+   | 42007 | Beaver |
+   | 42009 | Bedford |
+   | 42019 | Butler |
+   | 42021 | Cambria |
+   | 42051 | Fayette |
+   | 42059 | Greene |
+   | 42063 | Indiana |
+   | 42073 | Lawrence |
+   | 42111 | Somerset |
+   | 42125 | Washington |
+   | 42129 | Westmoreland |
+
+> **Tip:** Sort the extracted folder and search for `_42` to filter
+> to all Pennsylvania files, then pick out the 13 above. Ignore the
+> statewide file and other PA counties.
+
+You don't need to delete old QCEW files — the build script reads
+everything in the folder automatically.
+
+### New IPUMS ACS sample released (each fall)
+
+The first time you update ACS data, you'll need to create a free
+IPUMS account and rebuild Kevin's original extract with the new year
+added. After that, IPUMS remembers your selections and updates take
+about 5 minutes of clicking.
+
+#### First-time IPUMS setup (only the first ACS update)
+
+1. Go to **https://usa.ipums.org/usa/**
+2. **Create an account** — top-right "Login / Register." Use a
+   council email address so the account survives personnel changes
+3. Once logged in, click **"Get Data"** (the large blue button)
+4. Click **"SELECT SAMPLES"** at the top of the data cart page
+5. **Uncheck** the box that says "Default sample from each year"
+6. Under the **"USA SAMPLES"** section, check the box for **every
+   1-year ACS sample from 2015 onward**, including the new year
+   (e.g., 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024,
+   2025 — there is no 2020 1-year ACS due to COVID data quality
+   issues)
+7. Click **"SUBMIT SAMPLE SELECTIONS"**
+8. From the data cart page, use the **"Search"** box to find each
+   variable below, then click the **"+"** to add each to your cart:
+
+   | Variable  | Description |
+   |-----------|-------------|
+   | `YEAR`    | ACS sample year (auto-included) |
+   | `STATEFIP`| State FIPS code (auto-included) |
+   | `PUMA`    | Public Use Microdata Area |
+   | `PERWT`   | Person weight |
+   | `OCCSOC`  | Occupation, Standard Occupational Classification |
+   | `INDNAICS`| Industry, NAICS code |
+   | `INCWAGE` | Wage and salary income |
+
+   Some variables (`YEAR`, `STATEFIP`, `PERWT`) are auto-included by
+   IPUMS and may already be in your cart. That's fine.
+
+9. Click **"VIEW CART"** in the top-right
+10. Click **"CREATE DATA EXTRACT"**
+11. On the extract options page, change the data format to **`.csv`**.
+    Click **"Select Cases"** → check **"STATEFIP"** → **"Submit"** →
+    select **"42 Pennsylvania"**. Add a description like
+    `"PGH Tech ACS Data"`
+12. Click **"SUBMIT EXTRACT"**
+13. IPUMS will email you when the extract is ready (usually a few
+    minutes)
+
+#### Future ACS updates (every fall after the first)
+
+1. Go to **"My Data" → "Download or Revise Extracts"**
+2. Find your existing PTC extract and click **"Revise"**
+3. On the samples page, add the new year's ACS sample
+4. Re-submit
+
+This is much faster than building a new extract because all your
+variable selections carry over.
+
+#### Download and place the file
+
+1. Click the link in the email when the extract is ready, or go to
+   **"My Data" → "Download or Revise Extracts"**
+2. Click the **"DOWNLOAD.CSV"** button. The file downloads as
+   something like `usa_00005.csv.gz`
+3. Double-click the `.gz` file in your Downloads folder to decompress
+   it. You'll get a file like `usa_00005.csv` — you can delete the
+   `.gz` afterward
+4. **If the file isn't named exactly `usa_00005.csv`**, rename it to
+   that. The script expects this exact filename
+5. Move `usa_00005.csv` into `Data/ACS/`, replacing the existing file
+
+> **If you don't see a "DOWNLOAD.CSV" link:** click "Revise" on the
+> extract, change the data format to `.csv` under extract options,
+> and resubmit. The script can't read IPUMS's default fixed-width
+> `.dat` format.
+
+## Rebuild and republish
+
+1. Double-click `Pittsburgh Tech Council.Rproj` to open the project
+2. Open `Scripts/build_app_data.R` and click **Source**. Wait for the
+   "Build complete" message
+3. (Optional but recommended) Open `App/app.R`, click **Run App**,
+   and spot-check the new year shows up. Stop the app when done
+4. With `App/app.R` open, click the blue **Publish** button. The
+   dialog should remember your previous settings — same files
+   selected, same account, same title
+5. Click **Publish**
+
+In 2–3 minutes, the live dashboard at your shinyapps.io URL will be
+updated with the new data. Visit the URL in a browser to confirm.
+
+The whole refresh takes about 5 minutes once you're used to the
+workflow.
+
+---
+
+# Step 7 — Troubleshooting
+
+### "Cannot open file: Data/ACS/usa_00005.csv"
+
+The script can't find the data file. Three common causes:
+
+1. **The IPUMS file has a different number than `usa_00005.csv`.**
+   Either rename the file to `usa_00005.csv`, or open
+   `Scripts/build_app_data.R`, find the line:
+
+   ```r
+   data <- read.csv(here("Data", "ACS", "usa_00005.csv"))
+   ```
+
+   and change `usa_00005.csv` to your actual filename, save, and
+   re-source
+2. **The project wasn't opened from the `.Rproj` file.** Quit RStudio
+   completely (`Cmd+Q` on Mac, `Alt+F4` on Windows), then reopen by
+   double-clicking the `.Rproj` file at the project root
+3. **The file is still compressed (`.gz`).** IPUMS downloads as
+   `usa_00005.csv.gz`. Double-click the `.gz` to decompress; the
+   resulting `.csv` is what goes in `Data/ACS/`
+
+### `here()` shows a path that includes `/App/` or `/Scripts/`
+
+There's an extra `.Rproj` file or a `.here` file inside one of your
+subfolders that's confusing R. To fix:
+
+1. Quit RStudio completely
+2. Open Finder/File Explorer and navigate into `App/`, `Scripts/`,
+   `Guides/`. Toggle hidden files (`Cmd+Shift+.` on Mac) and delete
+   any `.Rproj` files, `.Rproj.user` folders, or `.here` files inside
+   those subfolders
+3. Make sure exactly one `.Rproj` file exists, and it's at the
+   top-level of `Pittsburgh Tech Council/`
+4. Reopen the project by double-clicking that `.Rproj` file
+
+### "could not find function `…`"
+
+A package didn't install. Re-run the install line from Step 2:
+
+```r
+install.packages(c("tidyverse", "zoo", "here", "shiny", "plotly", "bslib", "rsconnect"))
+```
+
+### "ApplicationDeployFailed" when publishing
+
+Usually a transient shinyapps.io issue. Wait a minute and click
+**Publish** again. If it persists, check that all `.rds` files in
+`App/` are checked in the publish dialog.
+
+### The published app shows old data
+
+Your local build worked but didn't make it to the server. Confirm:
+
+1. The `.rds` files in `App/` have today's "Modified" date in Finder
+   or File Explorer
+2. You clicked Publish *after* sourcing `build_app_data.R`, not
+   before
+3. All `.rds` files were checked in the publish dialog
+
+If all three are true and the live app still looks stale, hard-refresh
+the browser (`Cmd+Shift+R` on Mac, `Ctrl+Shift+R` on Windows) — the
+browser is probably cached.
+
+### IPUMS extract download link shows `.dat` instead of `.csv`
+
+The extract was submitted in the default fixed-width format. Click
+**"Revise"** on the extract, change the data format to `.csv` under
+extract options, and resubmit. The script can't read `.dat` files.
+
+### Anything else
+
+Contact Kevin Collins (**kacollinspitt@gmail.com**). Include the
+exact error message and a screenshot if possible.

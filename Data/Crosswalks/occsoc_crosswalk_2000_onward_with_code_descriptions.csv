@@ -1,0 +1,837 @@
+,2000 1% Census OCCSOC code,Description of Change,2000 5% Census OCCSOC code,Description of Change,2000-2004 ACS OCCSOC code,Description of Change,2005-2009 ACS/PRCS OCCSOC code,Description of Change,2010-2012 ACS/PRCS OCCSOC,Description of Change,2013-2017 ACS/PRCS OCCSOC code,Description of Change,2018 ACS/PRCS,Description of Change,Occupation title
+,0,,0,,0,,0,,0,,0,,0,,"Not Applicable (Under 16 years or not in the labor force, who last worked more than 5 years ago--also see occ code 992 or occsoc code 999920)"
+"MANAGEMENT, BUSINESS, SCIENCE, AND ARTS OCCUPATIONS:",,,,,,,,,,,,,,,
+Management Occupations:,,,,,,,,,,,,,,,
+,111011,,111011,,111011,(included in 1110XX),,,,,,,,,Chief Executives
+,,,,,,,1110XX,"(collapsed, includes 111011, 111031)",1110XX,"(includes 111011, 111031)",1110XX,"(includes 111011, 111031)",1110XX,"(includes 111011, 111031)",Chief Executives and Legislators
+,111021,,111021,,111021,,111021,,111021,,111021,,111021,,General and Operations Managers
+,111031,,111031,,111031,(included in 1110XX),,,,,,,,,Legislators
+,112011,,112011,,112011,,112011,,112011,,112011,,112011,,Advertising and Promotions Managers
+,112020,,112020,,112020,"(includes 112021, 112022)",112020,"(includes 112021, 112022)",112020,"(includes 112021, 112022)",112020,"(includes 112021, 112022)",,,Marketing and Sales Managers
+,,,,,,,,,,,,,112021,"(split, see 112020)",Marketing Managers
+,,,,,,,,,,,,,112022,"(split, see 112020)",Sales Managers
+,112031,,112031,,112031,"(includes 112030 and ""Public Relations and Fundraising Managers"")",112031,"(includes 112030 and ""Public Relations and Fundraising Managers"")",,,,,,,Public Relations Managers
+,,,,,,,,,112031,"(title change, see ""Public Relations Managers""; includes 112030)",112031,"(see ""Public Relations Managers""; includes 112030)",,,Public Relations and Fundraising Managers
+,,,,,,,,,,,,,112030,"(code change, see 112031)",Public Relations and Fundraising Managers
+,113011,,113011,,113011,"(includes 113012, 113013)",113011,"(includes 113012, 113013)",113011,"(includes 113012, 113013)",113011,"(includes 113012, 113013)",,,Administrative Services Managers
+,,,,,,,,,,,,,113012,"(split, see 113011)",Administrative Services Managers
+,,,,,,,,,,,,,113013,"(split, see 113011)",Facilities Managers
+,113021,,113021,,113021,,113021,,113021,,113021,,113021,,Computer and Information Systems Managers
+,113031,,113031,,113031,,113031,,113031,,113031,,113031,,Financial Managers
+,113040,,113040,,113040,(includes 113111-113131),113040,(includes 113111-113131),,,,,,,Human Resources Managers
+,,,,,,,,,113111,"(split, see 113040)",113111,(see 113040),113111,(see 113040),Compensation and Benefits Managers
+,,,,,,,,,113121,"(split, see 113040)",113121,(see 113040),113121,(see 113040),Human Resources Managers
+,,,,,,,,,113131,"(split, see 113040)",113131,(see 113040),113131,(see 113040),Training and Development Managers
+,113051,,113051,,113051,,113051,,113051,,113051,,113051,,Industrial Production Managers
+,113061,,113061,,113061,,113061,,113061,,113061,,113061,,Purchasing Managers
+,113071,,113071,,113071,,113071,,113071,,113071,,113071,,"Transportation, Storage, and Distribution Managers"
+,119011,,119011,,119011,,119011,(included in 119013),,,,,,,"Farm, Ranch, and Other Agricultural Managers"
+,,,,,,,,,119013,"(collapsed, includes 119011 and 119012)",119013,(includes 119011 and 119012),119013,(includes 119011 and 119012),"Farmers, Ranchers, and Other Agricultural Managers"
+,119012,,119012,,119012,(included in 119013),119012,(included in 119013),,,,,,,Farmers and Ranchers
+,119021,,119021,,119021,,119021,,119021,,119021,,119021,,Constructions Managers
+,119030,,119030,,119030,(includes Education And Childcare Administrators),119030,(includes Education And Childcare Administrators),119030,(includes Education And Childcare Administrators),119030,(includes Education And Childcare Administrators),,,Education Administrators
+,,,,,,,,,,,,,119030,"(title change, see Education Administrators)",Education And Childcare Administrators
+,119041,,119041,,119041,(includes Architectural and Engineering Managers),119041,(includes Architectural and Engineering Managers),,,,,,,Engineering Managers
+,,,,,,,,,119041,"(title change, see Engineering Managers)",119041,(see Engineering Managers),119041,(see Engineering Managers),Architectural and Engineering Managers
+,119051,,119051,,119051,,119051,,119051,,119051,,119051,,Food Service Managers
+,119061,,119061,,119061,(includes 394031),119061,(includes 394031),,,,,,,Funeral Directors
+,119071,,119071,,119071,(includes 119070),119071,(includes 119070),119071,(includes 119070),119071,(includes 119070),,,Gaming Managers
+,,,,,,,,,,,,,119070,"(title and code change, see 119071)",Entertainment And Recreation Managers
+,119081,,119081,,119081,,119081,,119081,,119081,,119081,,Lodging Managers
+,119111,,119111,,119111,,119111,,119111,,119111,,119111,,Medical and Health Services Managers
+,119121,,119121,,119121,,119121,,119121,,119121,,119121,,Natural Science Managers
+,119131,,119131,,119131,(included in 119190),,,,,,,,,Postmasters and Mail Superintendents
+,119141,,119141,,119141,,119141,,119141,,119141,,119141,,"Property, Real Estate, and Community Association Managers"
+,119151,,119151,,119151,,119151,,119151,,119151,,119151,,Social and Community Service Managers
+,,,,,,,,,119161,"(split, see 1311XX)",119161,(see 1311XX),119161,(see 1311XX),Emergency Management Directors
+,119199,,119199,,119199,(included in 119190),,,,,,,,,"Managers, All Other"
+,,,,,,,119190,"(2005), 1191XX (2006-) (collapsed, includes 119131, 119199)",,,,,,,Miscellaneous managers including postmansters and mail superintendents
+,,,,,,,,,119XXX,"(title and code change, see 119190; includes 119071, 119131, 119199, 1191XX, 131082)",119XXX,"(see 119190; includes 119071, 119131, 119199, 1191XX, 131082)",,,"Miscellaneous Managers, Including Funeral Service Managers and Postmasters and Mail Superintendents"
+,,,,,,,,,,,,,1191XX," (split, see 119XXX; includes 119131, 119190)",Other Managers
+Business and Financial Operations Occupations:,,,,,,,,,,,,,,,
+,131011,,131011,,131011,,131011,,131011,,131011,,131011,,"Agents and Business Managers of Artists, Performers, and Athletes"
+,131021,,131021,,131021,,131021,,131021,,131021,,131021,,"Buyers and Purchasing Agents, Farm Products"
+,131022,,131022,,131022,,131022,,131022,,131022,,131022,,"Wholesale and Retail Buyers, Except Farm Products"
+,131023,,131023,,131023,,131023,,131023,,131023,,131023,,"Purchasing Agents, Except Wholesale, Retail, and Farm Products"
+,131030,,131030,,131030,,131030,,131030,,131030,,131030,,"Claims Adjusters, Appraisers, Examiners, and Investigators"
+,131041,,131041,,131041,(includes Compliance Officers and 339093),131041,(includes Compliance Officers and 339093),,,,,,,"Compliance Officers, Except Agriculture, Construction, Health and Safety, and Transportation"
+,,,,,,,,,131041,"(split, see Compliance Officers, Except Agriculture, Construction, Health and Safety, and Transportation)",131041,"(see Compliance Officers, Except Agriculture, Construction, Health and Safety, and Transportation)",131041,"(see Compliance Officers, Except Agriculture, Construction, Health and Safety, and Transportation)",Compliance Officers
+,131051,,131051,,131051,,131051,,131051,,131051,,131051,,Cost Estimators
+,131070,,131070,,131070,"(includes 131070, 131141, 131151)",131070,"(includes 131070, 131141, 131151)",,,,,,,"Human Resources, Training, and Labor Relations Specialists"
+,,,,,,,,,131070,"(split, see 131070 split, see 451010)",131070,"(see 131070, 451010)",131070,"(see 131070, 451010)",Human Resources Workers
+,,,,,,,,,131141,"(split, see 131070)",131141,(see 131070),131141,(see 131070),"Compensation, Benefits, and Job Analysis Specialists"
+,,,,,,,,,131151,"(split, see 131070)",131151,(see 131070),131151,(see 131070),Training and Development Specialists
+,131081,,131081,,131081,,131081,,131081,,131081,,131081,,Logisticians
+,,,,,,,,,,,,,131082,"(split, see 119XXX; split, see 131199; split, see 151199)",Project Management Specialists
+,131111,,131111,,131111,,131111,,131111,,131111,,131111,,Management Analysts
+,131121,,131121,,131121,"(includes Meeting, Convention, and Event Planners)",131121,"(includes Meeting, Convention, and Event Planners)",,,,,,,Meeting and Convention Planners
+,,,,,,,,,131121,"(title change, see Meeting and Convention Planners; split, see 1311XX)",131121,"(see Meeting and Convention Planners; split, see 1311XX)",131121,"(see Meeting and Convention Planners; split, see 1311XX)","Meeting, Convention, and Event Planners"
+,,,,,,,,,131131,"(split, see 419099)",131131,(see 419099),131131,(see 419099),Fundraisers
+,1311XX,,1311XX,,1311XX,"(includes 119161, 131121, 131161, 131199)",1311XX,"(includes 119161, 131121, 131161, 131199)",,,,,,,Other Business Operations Specialist
+,,,,,,,,,131161,"(split, see 1311XX; split, see 193020)",131161,"(see 1311XX, 193020)",131161,"(see 1311XX, 193020)",Market Research Analysts and Marketing Specialists
+,,,,,,,,,131199,"(split, see 1311XX)",131199,"(see 1311XX; includes 131082 and ""Business Operations Specialists, All Other"")",,,"Business Operations Specialists, All Other"
+,,,,,,,,,,,,,131199,"(split, see Business Operations Specialists, All Other; see 1311XX)","Business Operations Specialists, All Other"
+,132011,,132011,,132011,,132011,,132011,,132011,,132011,,Accountants and Auditors
+,132021,,132021,,132021,(includes 132020),132021,(includes 132020),132021,(includes 132020),132021,(includes 132020),,,Appraisers and Assessors of Real Estate
+,,,,,,,,,,,,,132020,"(title and code change, see 132021)",Property appraisers and assessors
+,132031,,132031,,132031,,132031,,132031,,132031,,132031,,Budget Analysts
+,132041,,132041,,132041,,132041,,132041,,132041,,132041,,Credit Analysts
+,132051,,132051,,132051,(includes Financial and Investment Analysts),132051,(includes Financial and Investment Analysts),132051,(includes Financial and Investment Analysts),132051,(includes Financial and Investment Analysts),,,Financial Analysts
+,,,,,,,,,,,,,132051,"(title change, see Financial Analysts)",Financial and Investment Analysts
+,132052,,132052,,132052,,132052,,132052,,132052,,132052,,Personal Financial Advisors
+,132053,,132053,,132053,,132053,,132053,,132053,,132053,,Insurance Underwriters
+,132061,,132061,,132061,,132061,,132061,,132061,,132061,,Financial Examiners
+,132070,,132070,,132070,,132070,,132070,,132070,,132070,,Credit Counselors and Loan Officers
+,132081,,132081,,132081,,132081,,132081,,132081,,132081,,"Tax Examiners and Collectors, and Revenue Agents"
+,132082,,132082,,132082,,132082,,132082,,132082,,132082,,Tax Preparers
+,132099,,132099,,132099,(includes 1320XX),132099,(includes 1320XX),132099,(includes 1320XX),132099,(includes 1320XX),,,"Financial Specialists, All Other"
+,,,,,,,,,,,,,1320XX,"(title and code change, see 132099)",Other Financial Specialists
+Computer and Mathematical Occupations:,,,,,,,,,,,,,,,
+,1510XX,,1510XX,,1510XX,"(includes 151121, 151111, 151199, 151211, 151221, 151241, 151299)",1510XX,"(includes 151121, 151111, 151199, 151211, 151221, 151241, 151299)",,,,,,,Computer Scientists and Systems Analysts
+,,,,,,,,,151111,"(split, see 1510XX)",151111,(see 1510XX),,,Computer And Information Research Scientists
+,,,,,,,,,,,,,151221,"(code change, see 151111)",Computer And Information Research Scientists
+,,,,,,,,,151121,"(split, see 1510XX; includes 151211)",151121,(see 1510XX; includes 151211),,,Computer Systems Analysts
+,,,,,,,,,,,,,151211,"(code change, see 151121)",Computer Systems Analysts
+,,,,,,,,,151122,"(split, see 151081)",151122,(see 151081),,,Information Security Analysts
+,,,,,,,,,,,,,151212,"(code change, see 151122)",Information Security Analysts
+,151021,,151021,,151021,"(includes 151131, 151251)",151021,"(includes 151131, 151251)",,,,,,,Computer Programmers
+,,,,,,,,,151131,"(code change, see 151021; includes 151251)",151131,"(code change, see 151021; includes 151251)",,,Computer Programmers
+,,,,,,,,,,,,,151251,"(code change, see 151131)",Computer Programmers
+,151030,,151030,,151030,"(includes 15113X, 151252, 151253)",151030,"(includes 15113X, 151252, 151253)",,,,,,,Computer Software Engineers
+,,,,,,,,,15113X,"(title and code change, see 151030; includes 151252, 151253)",15113X,"(see 151030; includes 151252, 151253)",,,"Software Developers, Applications and Systems Software"
+,,,,,,,,,,,,,151252,"(split, see 15113X)",Software Developers
+,,,,,,,,,,,,,151253,"(split, see 15113X)",Software Quality Assurance Analysts And Testers
+,,,,,,,,,151134,"(split, see 151081; includes 151254, 151255)",151134,"(see 151081; includes 151254, 151255)",,,Web Developers
+,,,,,,,,,,,,,151254,"(split, see 151134)",Web Developers
+,,,,,,,,,,,,,151255,"(split, see 151134)",Web And Digital Interface Designers
+,151041,,151041,,151041,"(includes 151150, 151230)",151041,"(includes 151150, 151230)",,,,,,,Computer Support Specialists
+,,,,,,,,,151150,"(code change, see 151041; split, see 151081; includes 151230)",151150,(see 151041; includes 151230),,,Computer Support Specialists
+,,,,,,,,,,,,,151230,"(code change, see 151150)",Computer Support Specialists
+,151061,,151061,,151061,"(includes 151141, 15124X)",151061,"(includes 151141, 15124X)",,,,,,,Database Administrators
+,,,,,,,,,151141,"(code change, see 151061; includes 15124X)",151141,(see 151061; includes 15124X),,,Database Administrators
+,,,,,,,,,,,,,15124X,"(title and code change, see 151141)",Database Administrators And Architects
+,151071,,151071,,151071,"(includes 151142, 151244)",151071,"(includes 151142, 151244)",,,,,,,Network and Computer Systems Administrators
+,,,,,,,,,151142,"(code change, see 151071; split, see 151081; includes 151244)",151142,(see 151071; includes 151244),,,Network and Computer Systems Administrators
+,,,,,,,,,,,,,151244,"(code change, see 151142)",Network And Computer Systems Administrators
+,,,,,,,,,151143,"(split, see 1510XX, 151081; includes 151241)",151143,"(see 1510XX, 151081; includes 151241)",,,Computer Network Architects
+,,,,,,,,,,,,,151241,"(code change, see 151143)",Computer Network Architects
+,,,,,,,,,151199,"(split, see 1510XX; includes 151299, 131082)",151199,"(see 1510XX; includes 151299, 131082)",,,"Computer Occupations, All Other"
+,,,,,,,,,,,,,151299,"(code change, see 151199; title and code change, see 439011)","Computer Occupations, All Other"
+,151081,,151081,,151081,"(includes 151122, 151134, 151150, 151042, 151143, 151212, 151230, 151244, 151241, 151254, 151255)",151081,"(includes 151122, 151134, 151150, 151042, 151143, 151212, 151230, 151244, 151241, 151254, 151255)",,,,,,,Network Systems and Data Communications Analysts
+,152011,,152011,,152011,,152011,,152011,,152011,,152011,,Actuaries
+,152021,(included in 1520XX),,,152021,(included in 1520XX),,,,,,,,,Mathematicians
+,152031,,152031,,152031,,152031,,152031,,152031,,152031,,Operations Research Analysts
+,152041,(included in 1520XX),,,152041,(included in 1520XX),,,,,,,,,Statisticians
+,152090,(included in 1520XX),,,1520XX,"(included in ""Miscellaneous mathematical science occupations, including mathematicians and statisticians"")",,,,,,,,,Miscellaneous Mathematical Scientists and Technicians
+,,,1520XX," (includes 152021, 152041, 152090)",,,1520XX,"(collapsed, includes 152021, 152041, and ""Miscellaneous Mathematical Scientists and Technicians"")",1520XX,"(includes 152021, 152041, and ""Miscellaneous Mathematical Scientists and Technicians"")",1520XX,"(includes 152021, 152041, and ""Miscellaneous Mathematical Scientists and Technicians"")",,,"Miscellaneous mathematical science occupations, including mathematicians and statisticians"
+,,,,,,,,,,,,,1520XX,"(title change, see Miscellaneous mathematical science occupations, including mathematicians and statisticians)",Other Mathematical Science Occupations
+Architecture and Engineering Occupations:,,,,,,,,,,,,,,,
+,171010,,171010,,171010,"(includes 171011, 171012)",171010,"(includes 171011, 171012)",171010,"(includes 171011, 171012)",171010,"(includes 171011, 171012)",,,"Architects, Except Naval"
+,,,,,,,,,,,,,171011,"(split, see 171010)","Architects, Except Landscape And Naval"
+,,,,,,,,,,,,,171012,"(split, see 171010)",Landscape Architects
+,171020,,171020,,171020,,171020,,171020,,171020,,171020,,"Surveyors, Cartographers, and Photogrammetrists"
+,172011,,172011,,172011,,172011,,172011,,172011,,172011,,Aerospace Engineers
+,,,,,,,1720XX,"(includes 172021, 172031)",1720XX,"(collapsed, includes 172021, 172031)",1720XX,"(includes 172021, 172031)",1720XX,"(includes 172021, 172031)",Biomedical and Agricultural Engineers
+,172021,(included in 172XXX),,,,,172021,(included in 1720XX),,,,,,,Agricultural Engineers
+,172031,(included in 172XXX),,,,,172031,(included in 1720XX),,,,,,,Biomedical Engineers
+,172041,,172041,,172041,,172041,,172041,,172041,,172041,,Chemical Engineers
+,172051,,172051,,172051,,172051,,172051,,172051,,172051,,Civil Engineers
+,172061,,172061,,172061,,172061,,172061,,172061,,172061,,Computer Hardware Engineers
+,172070,,172070,,172070,,172070,,172070,,172070,,172070,,Electrical and Electronics Engineers
+,172081,,172081,,172081,,172081,,172081,,172081,,172081,,Environmental Engineers
+,172110,,172110,,172110,,172110,,172110,,172110,,172110,,"Industrial Engineers, including Health and Safety"
+,172121,,172121,,172121,,172121,,172121,,172121,,172121,,Marine Engineers and Naval Architects
+,172131,,172131,,172131,,172131,,172131,,172131,,172131,,Materials Engineers
+,172141,,172141,,172141,,172141,,172141,,172141,,172141,,Mechanical Engineers
+,172151,(included in 1721XX),,,172151,(included in 1721XX),,,,,,,,,"Mining and Geological Engineers, Including Mining Safety Engineers"
+,172161,,172161,,172161,(included in 1721YY),,,,,,,,,Nuclear Engineers
+,172171,(included in 1721XX),,,172171,(included in 1721XX),,,,,,,,,Petroleum Engineers
+,,,1721XX," (includes 172151, 172171)",,,1721XX,"(collapsed, includes 172151, 172171)",1721XX,"(includes 172151, 172171)",1721XX,"(includes 172151, 172171)",1721XX,"(includes 172151, 172171)","Petroleum, mining and geological engineers, including mining safety engineers"
+,172199,(included in 172XXX),,,172199,(included in 1721YY),,,,,,,,,"Engineers, All Other"
+,,,172XXX," (includes 172021, 172031, 172199)",,,1721YY,"(collapsed, includes 172161, 172199, and ""Other Engineers"")",1721YY,"(includes 172161, 172199, and ""Other Engineers"")",1721YY,"(includes 172161, 172199, and ""Other Engineers"")",,,"Miscellaneous engineeers, including nuclear engineers"
+,,,,,,,,,,,,,1721YY,"(title change, see ""Miscellaneous engineeers, including nuclear engineers""; includes 172161, 172199)",Other Engineers
+,173010,,173010,,173010,"(includes 173011, 17301X)",173010,"(includes 173011, 17301X)",173010,"(includes 173011, 17301X)",173010,"(includes 173011, 17301X)",,,Drafters
+,,,,,,,,,,,,,173011,"(split, see 173010)",Architectural and Civil Drafters
+,,,,,,,,,,,,,17301X,"(split, see 173010)",Other Drafters
+,173020,,173020,,173020,"(includes 173023, 17302X)",173020,"(includes 173023, 17302X)",173020,"(includes 173023, 17302X)",173020,"(includes 173023, 17302X)",,,"Engineering Technicians, Except Drafters"
+,,,,,,,,,,,,,173023,"(split, see 173020)",Electrical and Electronic Engineering Technologists And Technicians
+,,,,,,,,,,,,,17302X,"(split, see 173020)","Other Engineering Technologists And Technicians, Except Drafters"
+,173031,,173031,,173031,,173031,,173031,,173031,,173031,,Surveying and Mapping Technicians
+"Life, Physical, and Social Science Occupations:",,,,,,,,,,,,,,,
+,191010,,191010,,191010,,191010,,191010,,191010,,191010,,Agricultural and Food Scientists
+,191020,,191020,,191020,,191020,,191020,,191020,,191020,,Biological Scientists
+,191030,,191030,,191030,,191030,,191030,,191030,,191030,,Conservation Scientists and Foresters
+,191040,,191040,,191040,"(includes 1910XX and ""Other Life Scientists"")",191040,"(includes 1910XX and ""Other Life Scientists"")",,,,,,,Medical Scientists
+,,,,,,,,,1910XX,"(title and code change, see 191040; includes Other Life Scientists)",1910XX,(see 191040; includes Other Life Scientists),,,"Medical Scientists, and Life Scientists, All Other"
+,,,,,,,,,,,,,1910XX,"(title change, see ""Medical Scientists, and Life Scientists, All Other""; includes ""Other Life Scientists"")",Other life scientists
+,192010,,192010,,192010,,192010,,192010,,192010,,192010,,Astronomers and Physicists
+,192021,,192021,,192021,,192021,,192021,,192021,,192021,,Atmospheric and Space Scientists
+,192030,,192030,,192030,,192030,,192030,,192030,,192030,,Chemists and Materials Scientists
+,192040,,192040,,192040,"(includes 192041, 19204X)",192040,"(includes 192041, 19204X)",192040,"(includes 192041, 19204X)",192040,"(includes 192041, 19204X)",,,Environmental Scientists and Geoscientists
+,,,,,,,,,,,,,192041,"(split, see 192040)","Environmental Scientists And Specialists, Including Health"
+,,,,,,,,,,,,,19204X,"(split, see 192040)","Geoscientists And Hydrologists, Except Geographers"
+,192099,,192099,,192099,,192099,,192099,,192099,,192099,,"Physical Scientists, All Other"
+,193011,,193011,,193011,,193011,,193011,,193011,,193011,,Economists
+,193020,,193020,,193020,(includes 131161),193020,(includes 131161),,,,,,,Market and Survey Researchers
+,193030,,193030,,193030,"(includes 193033, 193034, 19303X)",193030,"(includes 193033, 193034, 19303X)",193030,"(includes 193033, 193034, 19303X)",193030,"(includes 193033, 193034, 19303X)",,,Psychologists
+,,,,,,,,,,,,,193033,"(split, see 193030)",Clinical And Counseling Psychologists
+,,,,,,,,,,,,,193034,"(split, see 193030)",School Psychologists
+,,,,,,,,,,,,,19303X,"(split, see 193030)",Other Psychologists
+,193041,(included in 1930XX),,,193041,(included in 1930XX),,,,,,,,,Sociologists
+,193051,,193051,,193051,,193051,,193051,,193051,,193051,,Urban and Regional Planners
+,193090,(included in 1930XX),,,193090,(included in 1930XX),,,,,,,,,Miscellaneous Social Scientists and Related Workers
+,,,1930XX," (includes 193041, 193090)",,,1930XX,"(collapsed, includes 193041, 193090, ""Miscellaneous Social Scientists, Including Survey Researchers and Sociologists,"" and ""Other Social Scientists"")",,,,,,,Miscellaneous social scientists including sociologists
+,,,,,,,,,1930XX,"(title change, see ""Miscellaneous social scientists including sociologists""; includes 193041, 193090, and ""Other Social Scientists"")",1930XX,"(see ""Miscellaneous social scientists including sociologists""; includes 193041, 193090,and ""Other Social Scientists"")",,,"Miscellaneous Social Scientists, Including Survey Researchers and Sociologists"
+,,,,,,,,,,,,,1930XX,"(title change, see ""Miscellaneous Social Scientists, Including Survey Researchers and Sociologists""; includes 193041, 193090)",Other Social Scientists
+,194011,,194011,,194011,(includes 194010),194011,(includes 194010),194011,(includes 194010),194011,(includes 194010),,,Agricultural And Food Science Technicians
+,,,,,,,,,,,,,194010,"(code change, see 194011)",Agricultural and Food Science Technicians
+,194021,,194021,,194021,,194021,,194021,,194021,,194021,,Biological Technicians
+,194031,,194031,,194031,,194031,,194031,,194031,,194031,,Chemical Technicians
+,194041,,194041,,194041,,194041,(included in 1940XX),,,,,,,Geological and Petroleum Technicians
+,,,,,,,,,1940XX,"(collapsed, includes 194041, 194051, and ""Environmental Science And Geoscience Technicians, And Nuclear Technicians"")",1940XX,"(includes 194041, 194051, and ""Environmental Science And Geoscience Technicians, And Nuclear Technicians"")",,,"Geological and Petroleum Technicians, and Nuclear Technicians"
+,,,,,,,,,,,,,1940XX,"(title change, see Geological and Petroleum Technicians, and Nuclear Technicians)","Environmental Science And Geoscience Technicians, And Nuclear Technicians"
+,194051,(included in 1940XX),,,194051,(included in 1940XX),,,,,,,,,Nuclear Technicians
+,1940XX,,,,1940XX,"(included in ""Miscellaneous life, physical, and social science technicians, including social science research assistants and nuclear technicians"")",,,,,,,,,"Other life, physical, and social science technicians"
+,,,1940XX, (includes 194051),,,1940XX,"(collapsed, includes 194051 and ""Miscellaneous life, physical, and social science technicians, including social science research assistants and nuclear technicians""; included in 1940YY)",,,,,,,"Miscellaneous life, physical, and social science technicians, including social science research assistants and nuclear technicians"
+,,,,,,,,,1940YY,"(title and code change, see ""Miscellaneous life, physical, and social science technicians, including social science research assistants and nuclear technicians""; includes ""Other life, physical, and social science technicians"")",1940YY,"(see ""Miscellaneous life, physical, and social science technicians, including social science research assistants and nuclear technicians""; includes ""Other life, physical, and social science technicians"")",,,"Miscellaneous Life, Physical, and Social Science Technicians, Including Social Science Research Assistants"
+,,,,,,,,,,,,,1940YY,"(code change, see Miscellaneous Life, Physical, and Social Science Technicians, Including Social Science Research Assistants)","Other Life, Physical, And Social Science Technicians"
+,,,,,,,,,,,,,195010,(new code),Occupational Health And Safety Specialists And Technicians
+Community and Social Service Occupations:,,,,,,,,,,,,,,,
+,211010,,211010,,211010,"(includes 211011-211015, 211019)",211010,"(includes 211011-211015, 211019)",211010,"(includes 211011-211015, 211019)",211010,"(includes 211011-211015, 211019)",,,Counselors
+,,,,,,,,,,,,,211011,"(split, see 211010)",Substance Abuse And Behavioral Disorder Counselors
+,,,,,,,,,,,,,211012,"(split, see 211010)","Educational, Guidance, And Career Counselors And Advisors"
+,,,,,,,,,,,,,211013,"(split, see 211010)",Marriage And Family Therapists
+,,,,,,,,,,,,,211014,"(split, see 211010)",Mental Health Counselors
+,,,,,,,,,,,,,211015,"(split, see 211010)",Rehabilitation Counselors
+,,,,,,,,,,,,,211019,"(split, see 211010)","Counselors, All Other"
+,211020,,211020,,211020,"(includes 211021-211023, 211029)",211020,"(includes 211021-211023, 211029)",211020,"(includes 211021-211023, 211029)",211020,"(includes 211021-211023, 211029)",,,Social Workers
+,,,,,,,,,,,,,211021,"(split, see 211020)","Child, Family, And School Social Workers"
+,,,,,,,,,,,,,211022,"(split, see 211020)",Healthcare Social Workers
+,,,,,,,,,,,,,211023,"(split, see 211020)",Mental Health And Substance Abuse Social Workers
+,,,,,,,,,,,,,211029,"(split, see 211020)",Social Workers All Other
+,211090,,211090,,211090,"(includes 211092, 211093, 21109X)",211090,"(includes 211092, 211093, 21109X)",,,,,,,Miscellaneous Community and Social Service Specialists
+,,,,,,,,,211092,"(split, see 211090)",211092,(see 211090),211092,(see 211090),Probation Officers and Correctional Treatment Specialists
+,,,,,,,,,211093,"(split, see 211090)",211093,(see 211090),211093,(see 211090),Social and Human Service Assistants
+,,,,,,,,,21109X,"(split, see 211090; includes Other Community And Social Service Specialists)",21109X,(see 211090; includes Other Community And Social Service Specialists),,,"Miscellaneous Community and Social Service Specialists, Including Health Educators and Community Health Workers"
+,,,,,,,,,,,,,21109X,"(title change, see Miscellaneous Community and Social Service Specialists, Including Health Educators and Community Health Workers)",Other Community And Social Service Specialists
+,212011,,212011,,212011,,212011,,212011,,212011,,212011,,Clergy
+,212021,,212021,,212021,,212021,,212021,,212021,,212021,,"Directors, Religious Activities and Education"
+,212099,,212099,,212099,,212099,,212099,,212099,,212099,,"Religious Workers, All Other"
+Legal Occupations:,,,,,,,,,,,,,,,
+,231011,,231011,,231011,(included in 231011; includes 231012),,,,,,,,,Lawyers
+,,,,,,,231011,"(2005, title change, see 231011), 2310XX (2006-, collapsed, includes 231011, 231020, 231012)",2310XX,"(includes 231020, 231011)",2310XX,"(includes 231020, 231011)",2310XX,"(includes 231020, 231011)","Lawyers, and judges, magistrates, and other judicial workers"
+,231020,,231020,,231020,(included in 231011),,,,,,,,,"Judges, Magistrates, and Other Judicial Workers"
+,,,,,,,,,231012,"(split, see 231011, 2310XX)",231012,"(see 231011, 2310XX)",231012,"(see 231011, 2310XX)",Judicial Law Clerks
+,232011,,232011,,232011,,232011,,,,,,,,Paralegals and Legal Assistants
+,,,,,,,,,232011,(occ code change),232011,,232011,,Paralegals and Legal Assistants
+,232090,,232090,,232090,"(includes 232093, 232099)",232090,"(includes 232093, 232099)",,,,,,,Miscellaneous Legal Support Workers
+,,,,,,,,,232090,"(split, see ""Miscellaneous Legal Support Workers""; includes 232093, 232099)",232090,"(see ""Miscellaneous Legal Support Workers""; includes 232093, 232099)",,,Miscellaneous Legal Support Workers
+,,,,,,,,,,,,,232093,"(split, see 232090)","Title Examiners, Abstractors, And Searchers"
+,,,,,,,,,,,,,232099,"(split, see 232090)","Legal Support Workers, All Other"
+Education Instruction and Library Occupations:,,,,,,,,,,,,,,,
+,251000,,251000,,251000,,251000,,251000,,251000,,,,Postsecondary Teachers
+,,,,,,,,,,,,,251000,(occ code change),Postsecondary Teachers
+,252010,,252010,,252010,,252010,,252010,,252010,,252010,,Preschool and Kindergarten Teachers
+,252020,,252020,,252020,,252020,,252020,,252020,,252020,,Elementary and Middle School Teachers
+,252030,,252030,,252030,,252030,,252030,,252030,,252030,,Secondary School Teachers
+,252040,,252040,,252040,,252040,,252050,,252050,,252050,,Special Education Teachers
+,253000,,253000,,253000,"(includes 253041, 2530XX)",253000,"(includes 253041, 2530XX)",253000,"(includes 253041, 2530XX)",253000,"(includes 253041, 2530XX)",,,Other Teachers and Instructors
+,,,,,,,,,,,,,253041,"(split, see 253000)",Tutors
+,,,,,,,,,,,,,2530XX,"(split, see 253000)",Other Teachers And Instructors
+,254010,,254010,,254010,,254010,,254010,,254010,,254010,,"Archivists, Curators, and Museum Technicians"
+,254021,,254021,,254021,(includes 254022),254021,(includes 254022),254021,(includes 254022),254021,(includes 254022),,,Librarians
+,,,,,,,,,,,,,254022,"(title and code change, see 254021)",Librarians And Media Collections Specialists
+,254031,,254031,,254031,,254031,,254031,,254031,,254031,,Library Technicians
+,259041,,259041,,259041,(includes 259040),259041,(includes 259040),259041,(includes 259040),259041,(includes 259040),,,Teacher Assistants
+,,,,,,,,,,,,,259040,"(code change, see 259041)",Teaching Assistants
+,2590XX,,2590XX,,2590XX,(includes Other Educational Instruction and Library Workers),2590XX,(includes Other Educational Instruction and Library Workers),2590XX,(includes Other Educational Instruction and Library Workers),2590XX,(includes Other Educational Instruction and Library Workers),,,"Other Education, Training, and Library Workers"
+,,,,,,,,,,,,,2590XX," (title change, see Other Education, Training, and Library Workers)",Other educational instruction and library workers
+"Arts, Design, Entertainment, Sports, and Media Occupations:",,,,,,,,,,,,,,,
+,271010,,271010,,271010,,271010,,271010,,271010,,271010,,Artists and Related Workers
+,271020,,271020,,271020,"(includes 271021-271026, 27102X)",271020,"(includes 271021-271026, 27102X)",271020,"(includes 271021-271026, 27102X)",271020,"(includes 271021-271026, 27102X)",,,Designers
+,,,,,,,,,,,,,271021,"(split, see 271020)",Commercial And Industrial Designers
+,,,,,,,,,,,,,271022,"(split, see 271020)",Fashion Designers
+,,,,,,,,,,,,,271023,"(split, see 271020)",Floral Designers
+,,,,,,,,,,,,,271024,"(split, see 271020)",Graphic Designers
+,,,,,,,,,,,,,271025,"(split, see 271020)",Interior Designers
+,,,,,,,,,,,,,271026,"(split, see 271020)",Merchandise Displayers And Windows Trimmers
+,,,,,,,,,,,,,27102X,"(split, see 271020)",Other Designers
+,272011,,272011,,272011,,272011,,272011,,272011,,272011,,Actors
+,272012,,272012,,272012,,272012,,272012,,272012,,272012,,Producers and Directors
+,272020,,272020,,272020,(includes 272021-272023),272020,(includes 272021-272023),272020,(includes 272021-272023),272020,(includes 272021-272023),,,"Athletes, Coaches, Umpires, and Related Workers"
+,,,,,,,,,,,,,272021,"(split, see 272020)",Athletes And Sports Competitors
+,,,,,,,,,,,,,272022,"(split, see 272020)",Coaches And Scouts
+,,,,,,,,,,,,,272023,"(split, see 272020)","Umpires, Referees, And Other Sports Officials"
+,272030,,272030,,272030,,272030,,272030,,272030,,272030,,Dancers and Choreographers
+,272040,,272040,,272040,"(includes 272041, 272042)",272040,"(includes 272041, 272042)",272040,"(includes 272041, 272042)",272040,"(includes 272041, 272042)",,,"Musicians, Singers, and Related Workers"
+,,,,,,,,,,,,,272041,"(split, see 272040)",Music Directors And Composers
+,,,,,,,,,,,,,272042,"(split, see 272040)",Musicians And Singers
+,,,,,,,,,,,,,272091,"(split, see 272099)","Disc Jockeys, Except Radio"
+,272099,,272099,,272099,"(includes 271091 and ""Entertainers and Performers, Sports and Related Workers, All Other""",272099,"(includes 271091 and ""Entertainers and Performers, Sports and Related Workers, All Other""",272099,"(includes 271091 and ""Entertainers and Performers, Sports and Related Workers, All Other""",272099,"(includes 271091 and ""Entertainers and Performers, Sports and Related Workers, All Other""",,,"Entertainers and Performers, Sports and Related Workers, All Other"
+,,,,,,,,,,,,,272099,"(split, see Entertainers and Performers, Sports and Related Workers, All Other)","Entertainers and Performers, Sports and Related Workers, All Other"
+,273010,,273010,,273010,"(includes 273011, 273099)",273010,"(includes 273011, 273099)",273010,"(includes 273011, 273099)",273010,"(includes 273011, 273099)",,,Announcers
+,,,,,,,,,,,,,273011,"(split, see 273010)",Broadcast Announcers And Radio Disc Jockeys
+,273020,,273020,,273020,(includes 273023),273020,(includes 273023),273020,(includes 273023),273020,(includes 273023),,,"News Analysts, Reporters and Correspondents"
+,,,,,,,,,,,,,273023,"(title and code change, see 273020)","News Analysts, Reporters, And Journalists"
+,273031,,273031,,273031,,273031,,273031,,273031,,273031,,Public Relations Specialists
+,273041,,273041,,273041,,273041,,273041,,273041,,273041,,Editors
+,273042,,273042,,273042,,273042,,273042,,273042,,273042,,Technical Writers
+,273043,,273043,,273043,,273043,,273043,,273043,,273043,,Writers and Authors
+,273090,,273090,,273090,"(includes 273091, 273092, 273099)",273090,"(includes 273091, 273092, 273099)",273090,"(includes 273091, 273092, 273099)",273090,"(includes 273091, 273092, 273099)",,,Miscellaneous Media and Communication Workers
+,,,,,,,,,,,,,273091,"(split, see 273090)",Interpreters And Translators
+,,,,,,,,,,,,,273092,"(split, see 273090)",Court Reporters And Simultaneous Captioners
+,,,,,,,,,,,,,273099,"(split, see 273010; split, see 273090)","Media And Communications Workers, All Other"
+,274010,(included in 2740XX),,,274010,(included in 2740XX),,,,,,,,,Broadcast and sound engineering technicians and radio operators
+,,,2740XX," (includes 274010, 274099)",,,2740XX,"(collapsed, includes 274010, 274099, 432099, and ""Other Media And Communication Equipment Workers"")",2740XX,"(includes 274010, 274099, 432099, and ""Other Media And Communication Equipment Workers"")",2740XX,"(includes 274010, 274099, 432099, and ""Other Media And Communication Equipment Workers"")",,,"Broadcast and Sound Engineering Technicians and Radio Operators, and Media and Communication Equipment Workers, All Other"
+,,,,,,,,,,,,,2740XX,"(split, see Broadcast and Sound Engineering Technicians and Radio Operators, and Media and Communication Equipment Workers, All Other)",Other Media And Communication Equipment Workers
+,274021,,274021,,274021,,274021,,274021,,274021,,274021,,Photographers
+,274030,,274030,,274030,,274030,,274030,,274030,,274030,,"Television, Video, and Motion Picture Camera Operators and Editors"
+,274099,(included in 2740XX),,,274099,(included in 2740XX),,,,,,,,,"Media and Communication Equipment Workers, All Other"
+Healthcare Practitioners and Technical Occupations:,,,,,,,,,,,,,,,
+,291011,,291011,,291011,,291011,,291011,,291011,,291011,,Chiropractors
+,291020,,291020,,291020,,291020,,291020,,291020,,291020,,Dentists
+,291031,,291031,,291031,,291031,,291031,,291031,,291031,,Dieticians and Nutritionists
+,291041,,291041,,291041,,291041,,291041,,291041,,291041,,Optometrists
+,291051,,291051,,291051,,291051,,291051,,291051,,291051,,Pharmacists
+,291060,,291060,,291060,"(includes 291210, 291240)",291060,"(includes 291210, 291240)",291060,"(includes 291210, 291240)",291060,"(includes 291210, 291240)",,,Physicians and Surgeons
+,,,,,,,,,,,,,291210,"(split, see 291060)",Physicians
+,,,,,,,,,,,,,291240,"(split, see 291060)",Surgeons
+,291071,,291071,,291071,,291071,,291071,,291071,,291071,,Physician Assistants
+,291081,,291081,,291081,,291081,,291081,,291081,,291081,,Podiatrists
+,291111,,291111,,291111,(includes 291141- 2911XX),291111,(includes 291141- 2911XX),,,,,,,Registered Nurses
+,291121,,291121,,291121,(includes 291181),291121,(includes 291181),,,,,,,Audiologists
+,,,,,,,,,291181,"(code change, see 291121)",291181,(see 291121),291181,(see 291121),Audiologists
+,291122,,291122,,291122,,291122,,291122,,291122,,291122,,Occupational Therapists
+,291123,,291123,,291123,,291123,,291123,,291123,,291123,,Physical Therapists
+,291124,,291124,,291124,,291124,,291124,,291124,,291124,,Radiation Therapists
+,291125,,291125,,291125,,291125,,291125,,291125,,291125,,Recreational Therapists
+,291126,,291126,,291126,,291126,,291126,,291126,,291126,,Respiratory Therapists
+,291127,,291127,,291127,,291127,,291127,,291127,,291127,,Speech-Language Pathologists
+,291129,,291129,,291129,(includes 29112X),291129,(includes 29112X),,,,,,,"Therapists, All Other"
+,,,,,,,,,29112X,"(split, see 291129; includes Other Therapists)",29112X,(see 291129; includes Other Therapists),,,"Other Therapists, Including Exercise Physiologists"
+,,,,,,,,,,,,,29112X,"(title change, see Other Therapists, Including Exercise Physiologists)",Other Therapists
+,291131,,291131,,291131,,291131,,291131,,291131,,291131,,Veterinarians
+,,,,,,,,,291141,"(split, see 291111)",291141,(see 291111),291141,(see 291111),Registered Nurses
+,,,,,,,,,291151,"(split, see 291111)",291151,(see 291111),291151,(see 291111),Nurse Anesthetists
+,,,,,,,,,2911XX,"(split, see 291111)",2911XX,(see 291111),2911XX,(see 291111),Nurse Practitioners and Nurse Midwives
+,,,,,,,,,,,,,291291,"(split, see 291199)",Acupuncturists
+,291199,,291199,,291199,"(includes 291291, 291299)",291199,"(includes 291291, 291299)",291199,"(includes 291291, 291299)",291199,"(includes 291291, 291299)",,,"Health Diagnosing and Treating Practitioners, All Other"
+,,,,,,,,,,,,,291299,"(split, see 291199)","Healthcare Diagnosing Or Treating Practitioners, All Other"
+,292010,,292010,,292010,,292010,,292010,,292010,,292010,,Clinical Laboratory Technologists and Technicians
+,292021,,292021,,292021,(includes 291292),292021,(includes 291292),292021,(includes 291292),292021,(includes 291292),,,Dental Hygienists
+,,,,,,,,,,,,,291292,"(code change, see 292021)",Dental Hygienists
+,292030,,292030,,292030,"(includes 292031, 292032, 292034, 292035, 29203X)",292030,"(includes 292031, 292032, 292034, 292035, 29203X)",292030,"(includes 292031, 292032, 292034, 292035, 29203X)",292030,"(includes 292031, 292032, 292034, 292035, 29203X)",,,Diagnostic Related Technologists and Technicians
+,,,,,,,,,,,,,292031,"(split, see 292030)",Cardiovascular Technologists And Technicians
+,,,,,,,,,,,,,292032,"(split, see 292030)",Diagnostic Medical Sonographers
+,,,,,,,,,,,,,292034,"(split, see 292030)",Radiologic Technologists And Technicians
+,,,,,,,,,,,,,292035,"(split, see 292030)",Magnetic Resonance Imaging Technologists
+,,,,,,,,,,,,,29203X,"(split, see 292030)",Nuclear Medicine Technologists And Medical Dosimetrists
+,292041,,292041,,292041,"(includes 292042, 292043)",292041,"(includes 292042, 292043)",292041,"(includes 292042, 292043)",292041,"(includes 292042, 292043)",,,Emergency Medical Technicians and Paramedics
+,,,,,,,,,,,,,292042,"(split, see 292041)",Emergency Medical Technicians
+,,,,,,,,,,,,,292043,"(split, see 292041)",Paramedics
+,292050,,292050,,292050,"(includes Health Diagnosing and Treating Practitioner Support Technicians, 292052, 292053, 292055, 292056, 29205X)",292050,"(includes Health Diagnosing and Treating Practitioner Support Technicians, 292052, 292053, 292055, 292056, 29205X)",,,,,,,Health Diagnosing and Treating Practitioner Support Technicians
+,,,,,,,,,292050,"(title change, see Health Diagnosing and Treating Practitioner Support Technicians; split, see 292090; includes 292052, 292053, 292055, 292056, 29205X)",292050,"(see Health Diagnosing and Treating Practitioner Support Technicians and 292090; includes 292052, 292053, 292055, 292056, 29205X)",,,Health Practitioner Support Technologists and Technicians
+,,,,,,,,,,,,,292052,"(split, see 292050)",Pharmacy Technicians
+,,,,,,,,,,,,,292053,"(split, see 292050)",Psychiatric Technicians
+,,,,,,,,,,,,,292055,"(split, see 292050)",Surgical Technologists
+,,,,,,,,,,,,,292056,"(split, see 292050)",Veterinary Technologists And Technicians
+,,,,,,,,,,,,,29205X,"(split, see 292050)",Dietetic Technicians And Ophthalmic Medical Technicians
+,292061,,292061,,292061,,292061,,292061,,292061,,292061,,Licensed Practical and Licensed Vocational Nurses
+,292071,,292071,,292071,"(includes 292072, 299000)",292071,"(includes 292072, 299000)",292071,"(includes 292072, 299000)",292071,"(includes 292072, 299000)",,,Medical Records and Health Information Technicians
+,,,,,,,,,,,,,292072,"(split, see 292071)",Medical Records Specialists
+,292081,,292081,,292081,,292081,,292081,,292081,,292081,,"Opticians, Dispensing"
+,292090,,292090,,292090,(includes 292050 and Miscellaneous Health Technologists and Technicians),292090,(includes 292050 and Miscellaneous Health Technologists and Technicians),,,,,,,Miscellaneous Health Technologists and Technicians
+,,,,,,,,,292090,"(split, see Miscellaneous Health Technologists and Technicians)",292090,(see Miscellaneous Health Technologists and Technicians),,,Miscellaneous Health Technologists and Technicians
+,,,,,,,,,,,,,292090,(occ code change),Miscellaneous Health Technologists and Technicians
+,299000,,299000,,299000,,299000,,299000,,299000,,,,Other Healthcare Practitioners and Technical Occupations
+,,,,,,,,,,,,,299000,"(split, see 292071)",Other Healthcare Practitioners and Technical Occupations
+SERVICE OCCUPATIONS:,,,,,,,,,,,,,,,
+Healthcare Support Occupations:,,,,,,,,,,,,,,,
+,311010,,311010,,311010,"(includes 311121, 311131, 31113X)",311010,"(includes 311121, 311131, 31113X)",311010,"(includes 311121, 311131, 31113X)",311010,"(includes 311121, 311131, 31113X)",,,"Nursing, Psychiatric, and Home Health Aides"
+,,,,,,,,,,,,,311121,"(split, see 311011)",Home Health Aides
+,,,,,,,,,,,,,311122,"(code change, see 399021)",Personal Care Aides
+,,,,,,,,,,,,,311131,"(split, see 311011)",Nursing Assistants
+,,,,,,,,,,,,,31113X,"(split, see 311011)",Orderlies And Psychiatric Aides
+,312010,,312010,,312010,,312010,,312010,,312010,,312010,,Occupational Therapy Assistants and Aides
+,312020,,312020,,312020,,312020,,312020,,312020,,312020,,Physical Therapist Assistants and Aides
+,319011,,319011,,319011,,319011,,319011,,319011,,319011,,Massage Therapists
+,319091,,319091,,319091,,319091,,319091,,319091,,319091,,Dental Assistants
+,,,,,,,,,319092,"(split, see 31909X)",319092,(see 31909X),319092,(see 31909X),Medical Assistants
+,,,,,,,,,319094,"(split, see 31909X)",319094,(see 31909X),319094,(see 31909X),Medical Transcriptionists
+,,,,,,,,,319095,"(split, see 31909X)",319095,(see 31909X),319095,(see 31909X),Pharmacy Aides
+,,,,,,,,,319096,"(split, see 31909X)",319096,(see 31909X),319096,(see 31909X),Veterinary Assistants and Laboratory Animal Caretakers
+,,,,,,,,,319097,"(split, see 31909X)",319097,(see 31909X),319097,(see 31909X),Phlebotmists
+,31909X,,31909X,,31909X,"(includes 31902-31907, and ""Healthcare Support Workers, All Other, Including Medical Equipment Preparers""; also includes ""Other Healthcare Support Workers"")",31909X,"(includes 31902-31907, and ""Healthcare Support Workers, All Other, Including Medical Equipment Preparers""; also includes ""Other Healthcare Support Workers"")",,,,,,,"Medical Assistants and Other Healthcare Support Occupations, except dental assistants"
+,,,,,,,,,31909X,"(split, see ""Medical Assistants and Other Healthcare Support Occupations, except dental assistants""; includes ""Other Healthcare Support Workers"")",31909X,"(see ""Medical Assistants and Other Healthcare Support Occupations, except dental assistants""; includes ""Other Healthcare Support Workers"")",,,"Healthcare Support Workers, All Other, Including Medical Equipment Preparers"
+,,,,,,,,,,,,,31909X,"(title change, see Healthcare Support Workers, All Other, Including Medical Equipment Preparers)",Other Healthcare Support Workers
+Protective Service Occupations:,,,,,,,,,,,,,,,
+,331011,,331011,,331011,,331011,,331011,,331011,,331011,,First-Line Supervisors of Correctional Officers
+,331012,,331012,,331012,,331012,,331012,,331012,,331012,,First-Line Supervisors of Police and Detectives
+,331021,,331021,,331021,,331021,,331021,,331021,,331021,,First-Line Supervisors of Fire Fighting and Prevention Workers
+,,,,,,,,,,,,,331090,"(collapsed, see 331099)","Miscellaneous First-Line Supervisors, Protective Service Workers"
+,331099,,331099,,331099,,331099,,331099,,331099,(included in 331090),,,"First-Line Supervisors of Protective Service Workers, All Other"
+,332011,,332011,,332011,,332011,,332011,,332011,,332011,,Firefighters
+,332020,,332020,,332020,,332020,,332020,,332020,,332020,,Fire Inspectors
+,333010,,333010,,333010,"(includes 333011, 333012)",333010,"(includes 333011, 333012)",333010,"(includes 333011, 333012)",333010,"(includes 333011, 333012)",,,"Bailiffs, Correctional Officers, and Jailers"
+,,,,,,,,,,,,,333011,"(split, see 333010)",Bailiffs
+,,,,,,,,,,,,,333012,"(split, see 333010)",Correctional Officers And Jailers
+,333021,,333021,,333021,,333021,,333021,,333021,,333021,,Detectives and Criminal Investigators
+,333031,(included in 3330XX),,,333031,(included in 3330XX),,,,,,,,,Fish and Game Wardens
+,333041,(included in 3330XX),,,333041,(included in 3330XX),,,,,,,,,Parking enforcement workers
+,,,3330XX," (includes 333031, 333041)",,,3330XX,"(collapsed, includes 333031, 333041, and Fish And Game Wardens And Parking Enforcement Officers)",3330XX,"(includes 333031, 333041, and Fish And Game Wardens And Parking Enforcement Officers)",3330XX,"(includes 333031, 333041, and Fish And Game Wardens And Parking Enforcement Officers)",,,Miscellaneous law enforcement workers
+,,,,,,,,,,,,,3330XX,"(title change, see Miscellaneous law enforcement workers)",Fish And Game Wardens And Parking Enforcement Officers
+,333051,(included in 333050),,,333051,(included in 333050),,,,,,,,,Police and Sheriff's Patrol Officers
+,,,333050," (includes code 333051, 333052)",,,333050,"(collapsed, includes 333051, 333052)",333050,"(includes 333051, 333052)",333050,"(includes 333051, 333052)",,,Police Officers
+,333052,(included in 333050),,,333052,(included in 333050),,,,,,,,,Transit and Railroad Police
+,,,,,,,,,,,,,333050,"(occ code change; includes 333051, 333052)",Police Officers
+,339011,,339011,,,,339011,,339011,,339011,,339011,,Animal Control Workers
+,339021,,339021,,339021,,339021,,339021,,339021,,339021,,Private Detectives and Investigators
+,339030,,339030,,339030,,339030,,,,,,,,Security Guards and Gaming Surveillance Officers
+,,,,,,,,,339030,(occ code change),339030,,339030,,Security Guards and Gaming Surveillance Officers
+,339091,,339091,,339091,(includes Crossing Guards and Flaggers),339091,(includes Crossing Guards and Flaggers),339091,(includes Crossing Guards and Flaggers),339091,(includes Crossing Guards and Flaggers),,,Crossing Guards
+,,,,,,,,,,,,,339091,"(title change, see Crossing Guards)",Crossing Guards And Flaggers
+,,,,,,,,,339093,"(split, see 131041)",339093,(see 131041),339093,(see 131041),Transportation Security Screeners
+,,,,,,,,,,,,,339094,"(split, see 33909X)",School Bus Monitors
+,,,,,33909X,"(includes ""Lifeguards and Other Protective Service Workers,"" ""Lifeguards and Other Recreational, and All Other Protective Service Workers,""  ""Other Protective Service Workers,"" and 339094)",,,,,,,,,"Miscellaneous protective service workers, except crossing guards, and including animal control workers"
+,33909X,,33909X,,,,33909X,"(title change, see ""Miscellaneous protective service workers, except crossing guards, and including animal control workers""; includes ""Lifeguards and Other Recreational, and All Other Protective Service Workers,""  ""Other Protective Service Workers,"" and 339094)",,,,,,,Lifeguards and Other Protective Service Workers
+,,,,,,,,,33909X,"(title change, see ""Lifeguards and Other Protective Service Workers""; includes ""Other Protective Service Workers"" and 339094)",33909X,"(see ""Lifeguards and Other Protective Service Workers""; includes ""Other Protective Service Workers"" and 339094)",,,"Lifeguards and Other Recreational, and All Other Protective Service Workers"
+,,,,,,,,,,,,,33909X,"(split, see Lifeguards and Other Recreational, and All Other Protective Service Workers)",Other Protective Service Workers
+Food Preparation and Serving Related Occupations:,,,,,,,,,,,,,,,
+,351011,,351011,,351011,,351011,,351011,,351011,,351011,,Chefs and Head Cooks
+,351012,,351012,,351012,,351012,,351012,,351012,,351012,,First-Line Supervisors of Food Preparation and Serving Workers
+,352010,,352010,,352010,,352010,,352010,,352010,,352010,,Cooks
+,352021,,352021,,352021,,352021,,352021,,352021,,352021,,Food Preparation Workers
+,353011,,353011,,353011,,353011,,353011,,353011,,353011,,Bartenders
+,353021,,353021,,353021,,353021,,353021,,353021,(included in 353023),,,"Combined Food Preparation and Serving Workers, Including Fast Food"
+,353022,,353022,,353022,,353022,,353022,,353022,(included in 353023),,,"Counter Attendant, Cafeteria, Food Concession, and Coffee Shop"
+,,,,,,,,,,,,,353023,"(collapsed, includes 353021, 353022)",Fast Food And Counter Workers
+,353031,,353031,,353031,,353031,,353031,,353031,,353031,,Waiters and Waitresses
+,353041,,353041,,353041,,353041,,353041,,353041,,353041,,"Food Servers, Nonrestaurant"
+,359011,(included in 3590XX),,,359011,(included in 3590XX),,,,,,,359011,"(split, see 3590XX)",Dining Room and Cafeteria Attendants and Bartender Helpers
+,,,3590XX," (includes 359011, 359099)",,,3590XX,"(collapsed, includes 359011, 359099)",3590XX,"(includes 359011, 359099)",3590XX,"(includes 359011, 359099)",,,Miscellaneous food preparation and serving related workers including dining room and cafeteria attendants and bartender helpers
+,359021,,359021,,359021,,359021,,359021,,359021,,359021,,Dishwashers
+,359031,,359031,,359031,,359031,,359031,,359031,,359031,,"Host and Hostesses, Restaurant, Lounge, and Coffee Shop"
+,359099,(included in 3590XX),,,359099,(included in 3590XX),,,,,,,359099,"(split, see 3590XX)","Food Preparation and Serving Related Workers, All Other"
+Building and Grounds Cleaning and Maintenance Occupations:,,,,,,,,,,,,,,,
+,371011,,371011,,371011,,371011,,371011,,371011,,371011,,First-Line Supervisors of Housekeeping and Janitorial Workers
+,371012,,371012,,371012,,371012,,371012,,371012,,371012,,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers"
+,37201X,,37201X,,37201X,,37201X,,37201X,,37201X,,37201X,,Janitors and Building Cleaners
+,372012,,372012,,372012,,372012,,372012,,372012,,372012,,Maids and Housekeeping Cleaners
+,372021,,372021,,372021,,372021,,372021,,372021,,372021,,Pest Control Workers
+,373010,,373010,,373010,"(includes 373011, 373013, 37301X)",373010,"(includes 373011, 373013, 37301X)",373010,"(includes 373011, 373013, 37301X)",373010,"(includes 373011, 373013, 37301X)",,,Grounds Maintenance Workers
+,,,,,,,,,,,,,373011,"(split, see 373010)",Landscaping And Groundskeeping Workers
+,,,,,,,,,,,,,373013,"(split, see 373010)",Tree Trimmers And Pruners
+,,,,,,,,,,,,,37301X,"(split, see 373010)",Other Grounds Maintenance Workers
+Personal Care and Service Occupations:,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,391000,"(split, see 391021; code change, see 391010)",Supervisors of Personal Care And Service Workers
+,391010,,391010,,391010,(includes 391000),391010,(includes 391000),391010,(includes 391000),391010,(includes 391000),,,First-Line Supervisors of Gaming Workers
+,391021,,391021,,391021,"(includes 391000, 531000",391021,"(includes 391000, 531000",391021,"(includes 391000, 531000",391021,"(includes 391000, 531000",,,First-Line Supervisors of Personal Service Workers
+,392011,,392011,,392011,,392011,,392011,,392011,,392011,,Animal Trainers
+,392021,,392021,,392021,(includes Animal Caretakers),392021,(includes Animal Caretakers),392021,(includes Animal Caretakers),392021,(includes Animal Caretakers),,,Nonfarm Animal Caretakers
+,,,,,,,,,,,,,392021,"(title change, see Nonfarm Animal Caretakers)",Animal Caretakers
+,393010,,393010,,393010,(includes Gambling Services Workers),393010,(includes Gambling Services Workers),393010,(includes Gambling Services Workers),393010,(includes Gambling Services Workers),,,Gaming Services Workers
+,,,,,,,,,,,,,393010,"(title change, see Gaming Services Workers)",Gambling Services Workers
+,393021,,393021,,,,393021,,393021,,393021,(included in 3930XX),,,Motion Picture Projectionists
+,393031,,393031,,393031,,393031,,393031,,393031,,393031,,"Ushers, Lobby Attendants, and Ticket Takers"
+,393090,,393090,,393090,,393090,,393090,,393090,(included in 3930XX),,,Miscellaneous Entertainment Attendants and Related Workers
+,,,,,,,,,,,,,3930XX,"(collapsed, includes 393090, 393021)",Other Entertainment Attendants And Related Workers
+,394000,,394000,,394000,(includes 3940XX),394000,(includes 3940XX),,,,,,,Funeral Service Workers
+,,,,,,,,,3940XX,"(title and code change, see 394000; includes Embalmers, Crematory Operators, and Funeral Attendants)",3940XX,"(see 394000; includes Embalmers, Crematory Operators, and Funeral Attendants)",,,Embalmers and Funeral Attendants
+,,,,,,,,,,,,,3940XX,"(title change, see Embalmers and Funeral Attendants; split, see 399099)","Embalmers, Crematory Operators, And Funeral Attendants"
+,,,,,,,,,394031,"(split, see 119061; includes Morticians, Undertakers, and Funeral Arrangers)",394031,"(see 119061; includes Morticians, Undertakers, and Funeral Arrangers)",,,"Morticians, Undertakers, and Funeral Directors"
+,,,,,,,,,,,,,394031,"(title change, see Morticians, Undertakers, and Funeral Directors)","Morticians, Undertakers, And Funeral Arrangers"
+,395011,,395011,,395011,,395011,,395011,,395011,,395011,,Barbers
+,395012,,395012,,395012,,395012,,395012,,395012,,395012,,"Hairdressers, Hairstylists, and Cosmetologists"
+,395090,,395090,,395090,"(includes 395092, 395094, 39509X)",395090,"(includes 395092, 395094, 39509X)",395090,"(includes 395092, 395094, 39509X)",395090,"(includes 395092, 395094, 39509X)",,,Miscellaneous Personal Appearance Workers
+,,,,,,,,,,,,,395092,"(split, see 395090)",Manicurists and Pedicurists
+,,,,,,,,,,,,,395094,"(split, see 395090)",Skincare Specialists
+,,,,,,,,,,,,,39509X,"(split, see 395090)",Other Personal Appearance Workers
+,396010,,396010,,396010,,396010,,396010,,396010,,396010,,"Baggage Porters, Bellhops, and Concierges"
+,396020,,396020,,396020,,396020,,397010,,397010,,397010,,Tour and Travel Guides
+,396030,,396030,,396030,"(includes 532031, 536061)",396030,"(includes 532031, 536061)",,,,,,,Transportation Attendants
+,399011,,399011,,399011,,399011,,399011,,399011,,399011,,Childcare Workers
+,399021,,399021,,399021,(includes 311122),399021,(includes 311122),399021,(includes 311122),399021,(includes 311122),,,Personal Care Aides
+,399030,,399030,,399030,"(includes 399031, 399032)",399030,"(includes 399031, 399032)",399030,"(includes 399031, 399032)",399030,"(includes 399031, 399032)",,,Recreation and Fitness Workers
+,,,,,,,,,,,,,399031,"(split, see 399030)",Exercise Trainers And Group Fitness Instructors
+,,,,,,,,,,,,,399032,"(split, see 399030)",Recreation Workers
+,399041,,399041,,399041,,399041,,399041,,399041,,399041,,Residential Advisors
+,399099,,399099,,399099,"(includes Embalmers, Crematory Operators, And Funeral Attendants)",399099,"(includes Embalmers, Crematory Operators, And Funeral Attendants)",399099,"(includes Embalmers, Crematory Operators, And Funeral Attendants)",399099,"(includes Embalmers, Crematory Operators, And Funeral Attendants)",,,"Personal Care and Service Workers, All Other"
+,,,,,,,,,,,,,399099,"(split, see Personal Care and Service Workers, All Other)","Personal Care and Service Workers, All Other"
+SALES AND OFFICE OCCUPATIONS:,,,,,,,,,,,,,,,
+Sales and Related Occupations:,,,,,,,,,,,,,,,
+,411011,,411011,,411011,,411011,,411011,,411011,,411011,,First-Line Supervisors of Retail Sales Workers
+,411012,,411012,,411012,,411012,,411012,,411012,,411012,,First-Line Supervisors of Non-Retail Sales
+,412010,,412010,,412010,,412010,,412010,,412010,,412010,,Cashiers
+,412021,,412021,,412021,,412021,,412021,,412021,,412021,,Counter and Rental Clerks
+,412022,,412022,,412022,,412022,,412022,,412022,,412022,,Parts Salespersons
+,412031,,412031,,412031,,412031,,412031,,412031,,412031,,Retail Salespersons
+,413011,,413011,,413011,,413011,,413011,,413011,,413011,,Advertising Sales Agents
+,413021,,413021,,413021,,413021,,413021,,413021,,413021,,Insurance Sales Agents
+,413031,,413031,,413031,,413031,,413031,,413031,,413031,,"Securities, Commodities, and Financial Services Sales Agents"
+,413041,,413041,,413041,,413041,,413041,,413041,,413041,,Travel Agents
+,413099,,413099,,413099,(includes 413091),413099,(includes 413091),413099,(includes 413091),413099,(includes 413091),,,"Sales Representatives, Services, All Other"
+,,,,,,,,,,,,,413091,"(title and code change, see 413099)","Sales Representatives Of Services, Except Advertising, Insurance, Financial Services, And Travel"
+,414010,,414010,,414010,,414010,,414010,,414010,,414010,,"Sales Representatives, Wholesale and Manufacturing"
+,419010,,419010,,419010,,419010,,419010,,419010,,419010,,"Models, Demonstrators, and Product Promoters"
+,419020,,419020,,419020,,419020,,419020,,419020,,419020,,Real Estate Brokers and Sales Agents
+,419031,,419031,,419031,,419031,,419031,,419031,,419031,,Sales Engineers
+,419041,,419041,,419041,,419041,,419041,,419041,,419041,,Telemarketers
+,419091,,419091,,419091,,419091,,419091,,419091,,419091,,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers"
+,419099,,419099,,419099,"(includes 131131, 419099)",419099,"(includes 131131, 419099)",,,,,,,"Sales and Related Workers, All Other"
+,,,,,,,,,419099,"(split, see 419099)",419099,(see 419099),419099,(see 419099),"Sales and Related Workers, All Other"
+Office and Administrative Support Occupations:,,,,,,,,,,,,,,,
+,431011,,431011,,431011,,431011,,431011,,431011,,431011,,First-Line Supervisors of Office and Administrative Support Workers
+,432011,,432011,,432011,,432011,,432011,,432011,,432011,,"Switchboard Operators, Including Answering Service"
+,432021,,432021,,432021,,432021,,432021,,432021,,432021,,Telephone Operators
+,432099,,432099,,432099,,432099,,432099,,432099,,,,"Communications Equipment Operators, All Other"
+,,,,,,,,,,,,,432099,"(split, see 274010)","Communications Equipment Operators, All Other"
+,433011,,433011,,433011,,433011,,433011,,433011,,433011,,Bill and Account Collectors
+,433021,,433021,,433021,,433021,,433021,,433021,,433021,,Billing and Posting Clerks
+,433031,,433031,,433031,,433031,,433031,,433031,,433031,,"Bookkeeping, Accounting, and Auditing Clerks"
+,433041,,433041,,433041,,433041,,433041,,433041,,,,Gaming Cage Workers
+,433051,,433051,,433051,,433051,,433051,,433051,,433051,,Payroll and Timekeeping Clerks
+,433061,,433061,,433061,,433061,,433061,,433061,,433061,,Procurement Clerks
+,433071,,433071,,433071,,433071,,433071,,433071,,433071,,Tellers
+,,,,,,,,,433099,"(split, see 439199)",433099,(see 439XXX; includes 4330XX),,,"Financial Clerks, All Other"
+,,,,,,,,,,,,,4330XX,"(title and code change, see 433099)",Other Financial Clerks
+,434011,,434011,,434011,,434011,,434011,,434011,(included in 434YYY),,,Brokerage Clerks
+,434021,(included in 434XXX),,,434021,(included in 434XXX),,,,,,,,,Correspondence Clerks
+,434031,,434031,,434031,,434031,,434031,,434031,,434031,,"Court, Municipal, and License Clerks"
+,434041,,434041,,434041,,434041,,434041,,434041,,434041,,"Credit Authorizers, Checkers, and Clerks"
+,434051,,434051,,434051,,434051,,434051,,434051,,434051,,Customer Service Representatives
+,434061,,434061,,434061,,434061,,434061,,434061,,434061,,"Eligibility Interviewers, Government Programs"
+,434071,,434071,,434071,,434071,,434071,,434071,,434071,,File Clerks
+,434081,,434081,,434081,,434081,,434081,,434081,,434081,,"Hotel, Motel, and Resort Desk Clerks"
+,434111,,434111,,434111,,434111,,434111,,434111,,434111,,"Interviewers, Except Eligibility and Loan"
+,434121,,434121,,434121,,434121,,434121,,434121,,434121,,"Library Assistants, Clerical"
+,434131,,434131,,434131,,434131,,434131,,434131,,434131,,Loan Interviewers and Clerks
+,434141,,434141,,434141,,434141,,434141,,434141,,434141,,New Account Clerks
+,434151,(included in 434XXX),,,434151,(included in 434XXX),,,,,,,,,Order Clerks
+,,,434XXX," (includes 434021, 434151)",,,434XXX,"(collapsed, includes 434021, 434151)",434XXX,"(includes 434021, 434151)",434XXX,"(includes 434021, 434151)",434XXX,"(includes 434021, 434151)",Correspondent clerks and order clerks
+,434161,,434161,,434161,,434161,,434161,,434161,,434161,,"Human Resources Assistants, Except Payroll and Timekeeping"
+,434171,,434171,,434171,,434171,,434171,,434171,,434171,,Receptionists and Information Clerks
+,434181,,434181,,434181,,434181,,434181,,434181,,434181,,Reservation and Transportation Ticket Agents and Travel Clerks
+,434199,,434199,,434199,,434199,,434199,,434199,(included in 434YYY),,,"Information and Record Clerks, All Other"
+,,,,,,,,,,,,,434YYY,"(collapsed, includes 434011, 434199)",Other Information And Records Clerks
+,435011,,435011,,435011,,435011,,435011,,435011,,435011,,Cargo and Freight Agents
+,435021,,435021,,435021,,435021,,435021,,435021,,435021,,Couriers and Messengers
+,435030,,435030,,435030,"(includes 435031, 435032)",435030,"(includes 435031, 435032)",435030,"(includes 435031, 435032)",435030,"(includes 435031, 435032)",,,Dispatchers
+,,,,,,,,,,,,,435031,"(split, see 435030)",Public Safety Telecommunicators
+,,,,,,,,,,,,,435032,"(split, see 435030)","Dispatchers, Except Police, Fire, And Ambulance"
+,435041,,435041,,435041,,435041,,435041,,435041,,435041,,"Meter Readers, Utilities"
+,435051,,435051,,435051,,435051,,435051,,435051,,435051,,Postal Service Clerks
+,435052,,435052,,435052,,435052,,435052,,435052,,435052,,Postal Service Mail Carriers
+,435053,,435053,,435053,,435053,,435053,,435053,,435053,,"Postal Service Mail Sorters, Processors, and Processing Machine Operators"
+,435061,,435061,,435061,,435061,,435061,,435061,,435061,,"Production, Planning, and Expediting Clerks"
+,435071,,435071,,435071,"(includes Shipping, Receiving, and Inventory Clerks)",435071,"(includes Shipping, Receiving, and Inventory Clerks)",435071,"(includes Shipping, Receiving, and Inventory Clerks)",435071,"(includes Shipping, Receiving, and Inventory Clerks)",,,"Shipping, Receiving, and Traffic Clerks"
+,,,,,,,,,,,,,435071,"(title change, see Shipping, Receiving, and Traffic Clerks)","Shipping, receiving, and inventory clerks"
+,435081,,435081,,435081,(includes 537065),435081,(includes 537065),435081,(includes 537065),435081,(includes 537065),,,Stock Clerks and Order Fillers
+,435111,,435111,,435111,,435111,,435111,,435111,,435111,,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping"
+,436010,,436010,,436010,(includes 436011- 436014),436010,(includes 436011- 436014),436010,(includes 436011- 436014),436010,(includes 436011- 436014),,,Secretaries and Administrative Assistants
+,,,,,,,,,,,,,436011,"(split, see 436010)",Executive Secretaries And Executive Administrative Assistants
+,,,,,,,,,,,,,436012,"(split, see 436010)",Legal Secretaries And Administrative Assistants
+,,,,,,,,,,,,,436013,"(split, see 436010)",Medical Secretaries And Administrative Assistants
+,,,,,,,,,,,,,436014,"(split, see 436010)","Secretaries And Administrative, Except Legal, Medical, And Executive"
+,439011,,439011,,439011,(includes 151299),439011,(includes 151299),439011,(includes 151299),439011,(includes 151299),,,Computer Operators
+,439021,,439021,,439021,,439021,,439021,,439021,,439021,,Data Entry Keyers
+,439022,,439022,,439022,,439022,,439022,,439022,,439022,,Word Processors and Typists
+,439031,,439031,,439031,(included in 439XXX),,,,,,,,,Desktop Publishers
+,439041,,439041,,439041,,439041,,439041,,439041,,439041,,Insurance Claims and Policy Processing Clerks
+,439051,,439051,,439051,,439051,,439051,,439051,,439051,,"Mail Clerks and Mail Machine Operators, Except Postal Service"
+,439061,,439061,,439061,,439061,,439061,,439061,,439061,,"Office Clerks, General"
+,439071,,439071,,439071,,439071,,439071,,439071,,439071,,"Office Machine Operators, Except Computer"
+,439081,,439081,,439081,,439081,,439081,,439081,,439081,,Proofreaders and Copy Markers
+,439111,,439111,,439111,,439111,,439111,,439111,,439111,,Statistical Assistants
+,439199,,439199,,439199,(included in 439XXX),,,,,,,,,"Office and Administrative Support Workers, All Other"
+,,,,,,,439XXX,"(collapsed, includes 439031, 439199; includes 4330XX and ""Other Office And Administrative Support Workers"")",,,,,,,Miscellaneous office and administrative support workers including desktop publishers
+,,,,,,,,,439XXX,"(split, see ""Miscellaneous office and administrative support workers including desktop publishers""; includes 439031, 439199)",439XXX,"(see ""Miscellaneous office and administrative support workers including desktop publishers""; includes 439031, 439199)",,,
+,,,,,,,,,,,,,439XXX,"(title change, see ""Miscellaneous office and administrative support workers including desktop publishers""; includes 439031, 439199)",Other Office And Administrative Support Workers
+"NATURAL RESOURCES, CONSTRUCTION, AND MAINTENANCE OCCUPATIONS:",,,,,,,,,,,,,,,
+"Farming, Fishing, and Forestry Occupations:",,,,,,,,,,,,,,,
+,451010,,451010,,451010,"(includes 131070, 451011)",451010,"(includes 131070, 451011)",,,,,,,"First-Line Supervisors/Managers/Contractors of Farming, Fishing, and Forestry Workers"
+,,,,,,,,,451011,"(split, see 451010)",451011,(see 451010),451011,(see 451010),"First-Line Supervisors of farming, fishing, and forestry workers"
+,452011,,452011,,452011,,452011,,452011,,452011,,452011,,Agricultural Inspectors
+,452021,(included in 4520XX),,,452021,(included in 4520XX),,,,,,,,,Animal Breeders
+,452041,,452041,,452041,,452041,,452041,,452041,,452041,,"Graders and Sorters, Agricultural Products"
+,452090,(included in 4520XX),,,452090,(included in 4520XX),,,,,,,,,Miscellaneous agricultural workers
+,,,4520XX," (includes 452021, 452090)",,,4520XX,"(collapsed, includes 452021, 452090, and ""Other agricultural workers"")",4520XX,"(includes 452021, 452090, and ""Other agricultural workers"")",4520XX,"(includes 452021, 452090, and ""Other agricultural workers"")",,,Miscellaneous agricultural workers including animal breeders
+,,,,,,,,,,,,,4520XX,"(title change, see Miscellaneous agricultural workers including animal breeders)",Other Agricultural Workers
+,453011,(included in 453000),,,453011,(included in 453000),,,,,,,,,Fishers and Related Fishing Workers
+,,,453000," (includes 453011, 453021)",,,453000,"(collapsed, includes 453011, 453021, 453031)",453000,"(includes 453011, 453021, 453031)",453000,"(includes 453011, 453021, 453031)",,,Fishing And Hunting Workers
+,453021,(included in 453000),,,453021,(included in 453000),,,,,,,,,Hunters and Trappers
+,,,,,,,,,,,,,453031,"(code change, see 453000)",Fishing And Hunting Workers
+,454011,,454011,,454011,,454011,,454011,,454011,,454011,,Forest and Conservation Workers
+,454020,,454020,,454020,,454020,,454020,,454020,,454020,,Logging Workers
+Construction and Extraction Occupations:,,,,,,,,,,,,,,,
+,471011,,471011,,471011,,471011,,471011,,471011,,471011,,First-Line Supervisors of Construction Trades and Extraction Workers
+,472011,,472011,,472011,,472011,,472011,,472011,,472011,,Boilermakers
+,472020,,472020,,472020,,472020,,472020,(included in 472XXX),,,,,"Brickmasons, Blockmasons, and Stonemasons"
+,,,,,,,,,,,472XXX,"(collapsed, includes 472020, 472171)",472XXX,"(includes 472020, 472171)","Brickmasons, Blockmasons, Stonemasons, and Reinforcing Iron and Rebar Workers"
+,472031,,472031,,472031,,472031,,472031,,472031,,472031,,Carpenters
+,472040,,472040,,472040,,472040,,472040,,472040,,472040,,"Carpet, Floor, and Tile Installers and Finishers"
+,472050,,472050,,472050,,472050,,472050,,472050,,472050,,"Cement Masons, Concrete Finishers, and Terrazzo Workers"
+,472061,,472061,,472061,,472061,,472061,,472061,,472061,,Construction Laborers
+,,,,,,,,,,,,,472070,"(collapsed, includes 472071-472073, 47207X)",Construction Equipment Operators
+,472071,,472071,,472071,,472071,,472071,,472071,(included in 472070),,,"Paving, Surfacing, and Tamping Equipment Operators"
+,472072,(included in 47207X),,,472072,(included in 47207X),,,,,,,,,Pile-Driver Operators
+,472073,(included in 47207X),,,472073,(included in 47207X),,,,,,,,,Operating Engineers and Other Construction Equipment Operators
+,,,47207X," (includes 472072, 472073)",,,47207X,"(collapsed, includes 472072, 472073)",47207X,"(includes 472072, 472073)",47207X,"(included in 472070; includes 472072, 472073)",,,"Construction equipment operators except paving, surfacing, and tamping equipment operators"
+,472080,,472080,,472080,,472080,,472080,,472080,,472080,,"Drywall Installers, Ceiling Tile Installers, and Tapers"
+,472111,,472111,,472111,,472111,,472111,,472111,,472111,,Electricians
+,472121,,472121,,472121,,472121,,472121,,472121,,472121,,Glaziers
+,472130,,472130,,472130,,472130,,472130,,472130,,472130,,Insulation Workers
+,472141,,472141,,472141,,472141,,472141,(included in 472140),,,,,"Painters, Construction and Maintenance"
+,,,,,,,,,,,472140,"(collapsed, includes 472141, 472142)",,,Painters and Paperhangers
+,,,,,,,,,,,,,472140,"(occ code change; includes 472141, 472142)",Painters and Paperhangers
+,472142,,472142,,472142,,472142,,472142,(included in 472140),,,,,Paperhangers
+,472150,,472150,,472150,"(includes 472151, 472152)",472150,"(includes 472151, 472152)",472150,"(includes 472151, 472152)",472150,"(includes 472151, 472152)",,,"Pipelayers, Plumbers, Pipefitters, and Steamfitters"
+,,,,,,,,,,,,,472151,"(split, see 472150)",Pipelayers
+,,,,,,,,,,,,,472152,"(split, see 472150)","Plumbers, Pipefitters, And Steamfitters"
+,472161,,472161,,472161,,472161,,472161,,472161,,472161,,Plasterers and Stucco Masons
+,472171,(included in 472XXX),,,472171,,472171,,472171,(included in 472XXX),,,,,Reinforcing Iron and Rebar Workers
+,472181,,472181,,472181,(includes Roofers),472181,(includes Roofers),,,,,,,Roofers
+,,,,,,,,,472181,"(split, see Roofers)",472181,(see Roofers),472181,(see Roofers),Roofers
+,472211,,472211,,472211,,472211,,472211,,472211,,472211,,Sheet Metal Workers
+,472221,(included in 472XXX),472XXX," (includes 472171, 472221)",472221,,472221,,472221,,472221,,472221,,Structural Iron and Steel Workers
+,,,,,,,,,,,,,472231,"(split, see 472181; split, see 4740XX; split, see 49909X)",Solar Photovoltaic Installers
+,473010,,473010,,473010,,473010,,473010,,473010,,473010,,"Helpers, Construction Trades"
+,474011,,474011,,474011,,474011,,474011,,474011,,474011,,Construction and Building Inspectors
+,474021,,474021,,474021,,474021,,474021,,474021,,474021,,Elevator Installers and Repairers
+,474031,,474031,,474031,,474031,,474031,,474031,,474031,,Fence Erectors
+,474041,,474041,,474041,,474041,,474041,,474041,,474041,,Hazardous Materials Removal Workers
+,474051,,474051,,474051,,474051,,474051,,474051,,474051,,Highway Maintenance Workers
+,474061,,474061,,474061,,474061,,474061,,474061,,474061,,Rail-Track Laying and Maintenance Equipment Operators
+,474071,,474071,,474071,(included in 4740XX),,,,,,,,,Septic Tank Servicers and Sewer Pipe Cleaners
+,474090,,474090,,474090,(included in 4740XX),,,,,,,,,Miscellaneous Construction and Related Workers
+,,,,,,,4740XX,"(collapsed, includes 474071, 474090, 472231, 4740XX)",,,,,,,Miscellaneous construction workers including septic tank servicers and sewer pipe cleaners
+,,,,,,,,,47XXXX,"(split, see 4740XX; includes 474071, 474090)",47XXXX,"(see 4740XX; includes 474071, 474090)",,,"Miscellaneous construction workers including solar Photovaltaic Installers, and septic tank servicers and sewer pipe cleaners"
+,,,,,,,,,,,,,4740XX,"(title and code change, see 47XXXX; includes 474071, 474090)",Other Construction And Related Workers
+,475010,(included in 4750YY),,,475010,(included in 4750YY),,,,,,,,,"Derrick, Rotary Drill, and Service Unit Operators, Oil, Gas, and Mining"
+,,,4750YY," (includes 475010, 475071)",,,4750YY,"(collapsed, includes 475010, 475071)",4750YY,"(includes 475010, 475071)",4750YY,"(includes 475010, 475071)",4750YY,"(includes 475010, 475071)","Derrick, rotary drill, and service unit operators, and roustabouts, oil, gas, and mining"
+,475021,,475021,,475021,(includes 475023),475021,(includes 475023),475021,(includes 475023),475021,(includes 475023),,,"Earth Drillers, Except Oil and Gas"
+,,,,,,,,,,,,,475020,"(split, see 475021)",Surface Mining Machine Operators And Earth Drillers
+,475031,,475031,,475031,(includes 475032),475031,(includes 475032),475031,(includes 475032),475031,(includes 475032),,,"Explosives Workers, Ordnance Handling Experts, and Blasters"
+,,,,,,,,,,,,,475032,"(split, see 475021; code change, see 475031)","Explosives Workers, Ordnance Handling Experts, And Blasters"
+,475040,,475040,,475040,(includes Underground Mining Machine Operators),475040,(includes Underground Mining Machine Operators),475040,(includes Underground Mining Machine Operators),475040,(includes Underground Mining Machine Operators),,,Mining Machine Operators
+,,,,,,,,,,,,,475040,"(split, see Mining Machine Operators; split, see 537030)",Underground Mining Machine Operators
+,475061,(included in 4750XX),,,475061,(included in 4750XX),,,,,,,,,"Roof Bolters, Mining"
+,475071,(included in 4750YY),,,475071,(included in 4750YY),,,,,,,,,"Roustabouts, Oil and Gas"
+,475081,(included in 4750XX),,,475081,(included in 4750XX),,,,,,,,,Helpers--Extraction Workers
+,4750XX,,,,4750XX,(included in Miscellaneous extraction workers including roof bolters and helpers),,,,,,,,,Other extraction workers
+,,,-,,,,4750XX,"(collapsed, includes ""Other extraction workers,"" 475061, 475081)",4750XX,"(includes ""Other extraction workers,"" 475061, 475081)",4750XX,"(includes ""Other extraction workers,"" 475061, 475081)",,,Miscellaneous extraction workers including roof bolters and helpers
+,,,4750XX," (includes 475061, 475081)",,,,,,,,,4750XX,"(split, see 475040; title and code change, see Miscellaneous extraction workers including roof bolters and helpers; includes 475061, 475081)",Other extraction workers
+"Installation, Maintenance, and Repair Occupations:",,,,,,,,,,,,,,,
+,491011,,491011,,491011,,491011,,491011,,491011,,491011,,"First-Line Supervisors of Mechanics, Installers, and Repairers"
+,492011,,492011,,492011,,492011,,492011,,492011,,492011,,"Computer, Automated Teller, and Office Machine Repairers"
+,492020,,492020,,492020,,492020,,492020,,492020,,492020,,Radio and Telecommunications Equipment Installers and Repairers
+,492091,,492091,,492091,,492091,,492091,,492091,,492091,,Avionics Technicians
+,492092,,492092,,492092,,492092,,492092,,492092,,492092,,"Electric Motor, Power Tool, and Related Repairers"
+,492093,(included in 49209X),,,492093,"(included in Electrical and electronics repairers, transportation equipment, and industrial and utility)",,,,,,,,,"Electrical and Electronics Installers and Repairers, Transportation Equipment"
+,49209X,,,,49209X,"(included in Electrical and electronics repairers, transportation equipment, and industrial and utility)",,,,,,,,,"Electrical and electronics repairers, industrial and utility"
+,,,49209X, (includes 492093),,,49209X,"(collapsed, includes 492093, ""Electrical and electronics repairers, industrial and utility,"" and ""Other Electrical And Electronic Equipment Mechanics, Installers, and Repairers"")",49209X,"(includes 492093, ""Electrical and electronics repairers, industrial and utility,"" and ""Other Electrical And Electronic Equipment Mechanics, Installers, and Repairers"")",49209X,"(includes 492093, ""Electrical and electronics repairers, industrial and utility,"" and ""Other Electrical And Electronic Equipment Mechanics, Installers, and Repairers"")",,,"Electrical and electronics repairers, transportation equipment, and industrial and utility"
+,,,,,,,,,,,,,49209X,"(title change, see ""Electrical and electronics repairers, industrial and utility,""; includes 492093; collapsed, includes 492096)","Other Electrical And Electronic Equipment Mechanics, Installers, and Repairers"
+,492096,,492096,,492096,,492096,,492096,,492096,(included in 49209X),,,"Electronic Equipment Installers and Repairers, Motor Vehicles"
+,492097,,492097,,492097,,492097,,492097,,492097,,492097,,Electronic Home Entertainment Equipment Installers and Repairers
+,492098,,492098,,492098,,492098,,492098,,492098,,492098,,Security and Fire Alarm Systems Installers
+,493011,,493011,,493011,,493011,,493011,,493011,,493011,,Aircraft Mechanics and Service Technicians
+,493021,,493021,,493021,,493021,,493021,,493021,,493021,,Automotive Body and Related Repairers
+,493022,,493022,,493022,,493022,,493022,,493022,,493022,,Automotive Glass Installers and Repairers
+,493023,,493023,,493023,,493023,,493023,,493023,,493023,,Automotive Service Technicians and Mechanics
+,493031,,493031,,493031,,493031,,493031,,493031,,493031,,Bus and Truck Mechanics and Diesel Engine Specialists
+,493040,,493040,,493040,,493040,,493040,,493040,,493040,,Heavy Vehicle and Mobile Equipment Service Technicians and Mechanics
+,493050,,493050,,493050,,493050,,493050,,493050,,493050,,Small Engine Mechanics
+,493090,,493090,,493090,,493090,,493090,,493090,,493090,,"Miscellaneous Vehicle and Mobile Equipment Mechanics, Installers, and Repairers"
+,499010,,499010,,499010,,499010,,499010,,499010,,499010,,Control and Valve Installers and Repairers
+,499021,,499021,,499021,,499021,,499021,,499021,,499021,,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers"
+,499031,,499031,,499031,,499031,,499031,,499031,,499031,,Home Appliance Repairers
+,49904X,,49904X,,49904X,,49904X,,49904X,,49904X,,49904X,,Industrial and Refractory Machinery Mechanic
+,499042,,499042,,499042,(includes 499071),499042,(includes 499071),,,,,,,"Maintenance and Repair Workers, General"
+,,,,,,,,,499071,"(code change, see 499042)",499071,(see 499042),499071,(see 499042),"Maintenance and Repair Workers, General"
+,499043,,499043,,499043,,499043,,499043,,499043,,499043,,"Maintenance Workers, Machinery"
+,499044,,499044,,499044,,499044,,499044,,499044,,499044,,Millwrights
+,499051,,499051,,499051,,499051,,499051,,499051,,499051,,Electrical Power-Line Installers and Repairers
+,499052,,499052,,499052,,499052,,499052,,499052,,499052,,Telecommunications Line Installers and Repairers
+,499060,,499060,,499060,,499060,,499060,,499060,,499060,,Precision Instrument and Equipment Repairers
+,499091,,499091,,499091,,499091,,499091,,499091,,499091,,"Coin, Vending, and Amusement Machine Servicers and Repairers"
+,499092,(included in 49909X),,,499092,(included in 49909X),,,,,,,,,Commercial Divers
+,499094,,499094,,499094,,499094,,499094,,499094,,499094,,Locksmiths and Safe Repairers
+,499095,,499095,,499095,,499095,,499095,(included in 4990XX),,,,,Manufactured Building and Mobile Home Installers
+,499096,,499096,,499096,,499096,,499096,,499096,,499096,,Riggers
+,499097,(included in 49909X),,,499097,(included in 49909X),,,,,,,,,Signal and Track Switch Repairers
+,499098,,499098,,499098,,499098,,499098,,499098,,499098,,"Helpers--Installation, Maintenance, and Repair Workers"
+,49909X,,,,49909X,(included in 4990XX),,,,,,,,,"Other Installation, Maintenance, and Repair Workers"
+,,,49909X," (includes 499092, 499097)",,,49909X,"(collapsed, includes 499092, 499097, and ""Other Installation, Maintenance, and Repair Workers"")",,,,,,,"Other installation, maintenance, and repair workers including commercial divers, and signal and track switch repairers"
+,,,,,,,,,49909X,"(split, see ""Other installation, maintenance, and repair workers including commercial divers, and signal and track switch repairers""; includes 499092, 499097)",,,,,"Other Installation, Maintenance, and Repair Workers Including Wind Turbine Service Technicians, and Commercial Divers, and Signal and Track Switch Repairers"
+,,,,,,,,,,,4990XX,"(title and code change, see 49909X; includes 499092, 409095, 499097)",,,"Miscellaneous Installation, Maintenance, and Repair Workers, Including, Wind Turbine Service Technicians"
+,,,,,,,,,,,,,4990XX,"(title change, see ""Miscellaneous Installation, Maintenance, and Repair Workers, Including, Wind Turbine Service Technicians""; includes 499092, 409095, 499097)","Other Installation, Maintenance, And Repair Workers"
+"PRODUCTION, TRANSPORTATION, AND MATERIAL MOVING OCCUPATIONS:",,,,,,,,,,,,,,,
+Production Occupations:,,,,,,,,,,,,,,,
+,511011,,511011,,511011,,511011,,511011,,511011,,511011,,First-Line Supervisors of Production and Operating Workers
+,512011,,512011,,512011,,512011,,512011,,512011,(included in 5120XX),,,"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers"
+,512020,,512020,,512020,,512020,,512020,,512020,,512020,,"Electrical, Electronics, and Electromechanical Assemblers"
+,512031,,512031,,512031,,512031,,512031,,512031,,512031,,Engine and Other Machine Assemblers
+,512041,,512041,,512041,,512041,,512041,,512041,,512041,,Structural Metal Fabricators and Fitters
+,512090,,512090,,512090,,512090,,512090,,512090,(included in 5120XX),,,Miscellaneous Assemblers and Fabricators
+,,,,,,,,,,,,,5120XX,"(collapsed, includes 512090, 512011)",Other Assemblers and Fabricators
+,513011,,513011,,513011,,513011,,513011,,513011,,513011,,Bakers
+,513020,,513020,,513020,,513020,,513020,,513020,,513020,,"Butchers and Other Meat, Poultry, and Fish Processing Workers"
+,513091,,513091,,513091,,513091,,513091,,513091,,513091,,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders"
+,513092,,513092,,513092,,513092,,513092,,513092,,513092,,Food Batchmakers
+,513093,,513093,,513093,,513093,,513093,,513093,,513093,,Food Cooking Machine Operators and Tenders
+,,,,,,,,,513099,"(split, see 5191XX)",513099,(see 5191XX),513099,(see 5191XX),"Food Processing Workers, All Other"
+,514010,,514010,,514010,(includes 519160),514010,(includes 519160),514010,(includes 519160),514010,(includes 519160),,,Computer Control Programmers and Operators
+,,,,,,,,,,,,,519160,"(title and code change, see 514010; split, see 5191XX)",Computer Numerically Controlled Tool Operators And Programmers
+,,,,,,,,,,,,,514020,"(collapsed, includes 514021-514023)","Forming Machine Setters, Operators, And Tenders, Metal And Plastic"
+,514021,,514021,,514021,,514021,,514021,,514021,(included in 514020),,,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic"
+,514022,,514022,,514022,,514022,,514022,,514022,(included in 514020),,,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic"
+,514023,,514023,,514023,,514023,,514023,,514023,(included in 514020),,,"Rolling Machine Setters, Operators, and Tenders, metal and Plastic"
+,,,,,,,,,,,514030,"(collapsed, includes 514031, 514032, 514033, 514034, 514035, 51403X)",,,"Machine Tool Cutting setters, Operators, and Tenders, Metal and Plastic"
+,514031,,514031,,514031,,514031,,514031,(included in 514030),,,514031,"(split, see 514030)","Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic"
+,514032,,514032,,514032,,514032,,514032,(included in 514030),,,,,"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic"
+,514033,,514033,,514033,,514033,,514033,(included in 514030),,,514033,"(split, see 514030)","Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic"
+,514034,,514034,,514034,,514034,,514034,"(included in 514030 (2013), 51403X (2018))",,,,,"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic"
+,514035,(included in 514XXX),,,514035,"(included in 514XXX (2005-2012), 514030 (2013), 51403X (2018))",,,,,,,,,"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic"
+,,,,,,,,,,,,,51403X,"(split, see 514030; includes 514032, 514034, 514035)","Other Machine Tool Setters, Operators, And Tenders, Metal And Plastic"
+,514041,,514041,,514041,,514041,,514041,,514041,,514041,,Machinists
+,514050,,514050,,514050,,514050,,514050,,514050,,514050,,"Metal Furnace Operators, Tenders, Pourers, and Casters"
+,514060,,514060,,514060,,514060,,514060,(included in 5140XX),,,,,"Model Makers and Patternmakers, Metal and Plastic"
+,514070,,514070,,514070,,514070,,514070,(included in 5140XX),,,,,"Molders and Molding Machine Setters, Operators, and Tenders, Metal and Plastic"
+,,,,,,,,,,,5140XX,"(collapsed, includes 514060, 514070)",5140XX,"(includes 514060, 514070)","Model Makers, Patternmakers, and Molding Machine Setters, Metal and Plastic"
+,514081,(included in 514XXX),,,514081,(included in 514XXX),,,,,,,,,"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic"
+,514111,,514111,,514111,,514111,,514111,,514111,,514111,,Tool and Die Makers
+,514120,,514120,,514120,,514120,,514120,,514120,,514120,,"Welding, Soldering, and Brazing Workers"
+,514191,,514191,,514191,,514191,,514191,(included in 514XXX),,,,,"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic"
+,514192,,514192,,514192,(included in 514XXX),,,,,,,,,"Layout Workers, Metal and Plastic"
+,514193,,514193,,514193,,514193,,514193,(included in 514XXX),,,,,"Plating and Coating Machine Setters, Operators, and Tenders, Metal and Plastic"
+,514194,,514194,,514194,,514194,,514194,(included in 514XXX),,,,,"Tool Grinders, Filers, and Sharpeners"
+,514199,(included in 514XXX),,,514199,(included in 514XXX),,,,,,,,,"Metal Workers and Plastic Workers, All Other"
+,,,,,,,514XXX,"(collapsed, includes 514035, 514081, 514192, 514199)",514XXX,"(includes 514035, 514081, 514192, 514199)",,,,,"Miscellaneous metal workers and plastic workers including milling and planing machine setters, and multiple machine tool setters, and lay-out workers"
+,,,,,,,,,,,514XXX,"(collapsed, includes 514081, 514191, 514192, 514193, 514194, 514199, and ""Miscellaneous metal workers and plastic workers including milling and planing machine setters, and multiple machine tool setters, and lay-out workers""; included in ""Other Metal Workers And Plastic Workers"")",,,"Miscellaneous Metal Workers and Plastic Workers, Including Multiple Machine Tool Setters"
+,,,514XXX," (includes 514035, 514081, 514199)",,,,,,,,,514XXX,"(collapsed, includes 514081, 514191, 514192, 514193, 514194, 514199, ""Miscellaneous metal workers and plastic workers including milling and planing machine setters, and multiple machine tool setters, and lay-out workers"" and ""Miscellaneous Metal Workers and Plastic Workers, Including Multiple Machine Tool Setters"")",Other Metal Workers And Plastic Workers
+,515010,,515010,,515010,(includes 515113),515010,(includes 515113),,,,,,,Bookbinders and Bindery Workers
+,515021,,515021,,515021,"(includes 515112, 515113)",515021,"(includes 515112, 515113)",,,,,,,Job Printers
+,515022,,515022,,515022,(includes 515111),515022,(includes 515111),,,,,,,Prepress Technicians and Workers
+,,,,,,,,,515111,"(code change, see 515022)",515111,"(code change, see 515022)",515111,"(code change, see 515022)",Prepress Technicians and Workers
+,515023,,515023,,515023,(includes 515112),515023,(includes 515112),,,,,,,Printing Machine Operators
+,,,,,,,,,515112,"(split, see 515021; code change, see 515023)",515112,"(see 515021; code change, see 515023)",515112,"(see 515021; code change, see 515023)",Printing Press Operators
+,,,,,,,,,515113,"(split, see 515021; code change, see 515010)",515113,"(see 515021; code change, see 515010)",515113,"(see 515021; code change, see 515010)",Print Binding and Finishing Workers
+,516011,,516011,,516011,,516011,,516011,,516011,,516011,,Laundry and Dry-Cleaning Workers
+,516021,,516021,,516021,,516021,,516021,,516021,,516021,,"Pressers, Textile, Garment, and Related Materials"
+,516031,,516031,,516031,,516031,,516031,,516031,,516031,,Sewing Machine Operators
+,516041,,516041,,516041,,516041,,516041,(included in 516040),,,,,Shoe and Leather Workers and Repairers
+,,,,,,,,,,,516040,"(collapsed, includes 516041, 516042)",,,Shoe and Leather Workers
+,,,,,,,,,,,,,516040,"(occ code change; includes 516041, 516042) ",Shoe and Leather Workers
+,516042,,516042,,516042,,516042,,516042,(included in 516040),,,,,Shoe Machine Operators and Tenders
+,516050,,516050,,516050,,516050,,516050,,516050,,516050,,"Tailors, Dressmakers, and Sewers"
+,,,,,,,,,,,,,516060,"(collapsed, includes 516061-516064, 51606X)","Textile Machine Setters, Operators, And Tenders"
+,516061,,516061,,516061,(included in 51606X),,,,,,,,,Textile Bleaching and Dyeing Machine Operators and Tenders
+,516062,,516062,,516062,(included in 51606X),,,,,,,,,"Textile Cutting Machine Setters, Operators, and Tenders"
+,,,,,,,51606X,"(collapsed, includes 516061, 516062)",51606X,"(includes 516061, 516062)",51606X,"(included in 516060; includes 516061, 516062)",,,"Textile bleaching and dyeing, and cutting machine setters, operators, and tenders"
+,516063,,516063,,516063,,516063,,516063,,516063,(included in 516060),,,"Textile Knitting and Weaving Machine Setters, Operators, and Tenders"
+,516064,,516064,,516064,,516064,,516064,,516064,(included in 516060),,,"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders"
+,516091,(included in 51609X),,,516091,(included in 51609X),,,,,,,,,"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers"
+,516092,(included in 51609X),,,516092,(included in 501609X,,,,,,,,,Fabric and Apparel Patternmakers
+,516093,,516093,,516093,,516093,,516093,,516093,,516093,,Upholsterers
+,516099,(included in 51609X),,,516099,(included in 51609X),,,,,,,,,"Textile, Apparel, and Furnishings Workers, All Other"
+,,,51609X," (includes 516091, 516092, 516099)",,,51609X,"(collapsed, includes 516091, 516092, 516099)",51609X,"(includes 516091, 516092, 516099)",51609X,"(includes 516091, 516092, 516099, and ""Other Textile, Apparel, And Furnishings Workers"")",,,"Miscellaneous textile, apparel, and furnishings workers except upholsterers"
+,,,,,,,,,,,,,51609X,"(title change, see Miscellaneous textile, apparel, and furnishings workers except upholsterers; includes 516091, 516092, 516099)","Other Textile, Apparel, And Furnishings Workers"
+,517011,,517011,,517011,,517011,,517011,,517011,,517011,,Cabinetmakers and Bench Carpenters
+,517021,,517021,,517021,,517021,,517021,,517021,,517021,,Furniture Finishers
+,517030,(included in 5170XX),,,517030,(included in 5170XX),,,,,,,,,"Model Makers and Patternmakers, Wood"
+,517041,,517041,,517041,,517041,,517041,,517041,,517041,,"Sawing Machine Setters, Operators, and Tenders, Wood"
+,517042,,517042,,517042,,517042,,517042,,517042,,517042,,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing"
+,517099,(included in 5170XX),,,517099,(included in 5170XX),,,,,,,,,"Woodworkers, All Other"
+,,,5170XX," (includes 517030, 517099)",,,5170XX,"(collapsed, includes 517030, 517099)",5170XX,"(includes 517030, 517099)",5170XX,"(includes 517030, 517099)",,,Miscellaneous woodworkers including model makers and patternmakers
+,,,,,,,,,,,,,5170XX,"(title change, see 5170XX; includes 517030, 517099)",Other Woodworkers
+,518010,,518010,,518010,,518010,,518010,,518010,,518010,,"Power Plant Operators, Distributors, and Dispatchers"
+,518021,,518021,,518021,,518021,,518021,,518021,,518021,,Stationary Engineers and Boiler Operators
+,518031,,518031,,518031,,518031,,518031,,518031,,518031,,Water and Wastewater Treatment Plant and System Operators
+,518090,,518090,,518090,,518090,,518090,,518090,,518090,,Miscellaneous Plant and System Operators
+,519010,,519010,,519010,,519010,,519010,,519010,,519010,,"Chemical Processing Machine Setters, Operators, and Tenders"
+,519020,,519020,,519020,,519020,,519020,,519020,,519020,,"Crushing, Grinding, Polishing, Mixing, and Blending Workers"
+,519030,,519030,,519030,,519030,,519030,,519030,,519030,,Cutting Workers
+,519041,,519041,,519041,,519041,,519041,,519041,,519041,,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders"
+,519051,,519051,,519051,,519051,,519051,,519051,,519051,,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders"
+,519061,,519061,,519061,,519061,,519061,,519061,,519061,,"Inspectors, Testers, Sorters, Samplers, and Weighers"
+,519071,,519071,,519071,,519071,,519071,,519071,,519071,,Jewelers and Precious Stone and Metal Workers
+,519080,,519080,,519080,,519080,,519080,,519080,,519080,,"Medical, Dental, and Ophthalmic Laboratory Technicians"
+,519111,,519111,,519111,,519111,,519111,,519111,,519111,,Packaging and Filling Machine Operators and Tenders
+,519120,,519120,,519120,,519120,,519120,,519120,,519120,,Painting Workers
+,519130,,519130,,519130,,519130,,519151,,519151,,519151,,Photographic Process Workers and Processing Machine Operators
+,519141,(included in 5191XX),,,519141,(included in 5191XX),,,,,,,,,Semiconductor Processors
+,519191,,519191,,519191,(includes Adhesive Bonding Machine Operators and Tenders),519191,(includes Adhesive Bonding Machine Operators and Tenders),,,,,,,Cementing and Gluing Machine Operators and Tenders
+,,,,,,,,,519191,"(title change, see Cementing and Gluing Machine Operators and Tenders)",519191,(see Cementing and Gluing Machine Operators and Tenders),519191,(see Cementing and Gluing Machine Operators and Tenders),Adhesive Bonding Machine Operators and Tenders
+,519192,,519192,,519192,,519192,,519192,(included in 5191XX),,,,,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders"
+,519193,(included in 5191XX),,,519193,(included in 5191XX),,,,,,,,,Cooling and Freezing Equipment Operators and Tenders
+,519194,,519194,,519194,,519194,,519194,,519194,,519194,,Etchers and Engravers
+,519195,,519195,,519195,,519195,,519195,,519195,,519195,,"Molders, Shapers, and Casters, Except Metal and Plastic"
+,519196,,519196,,519196,,519196,,519196,,519196,,519196,,"Paper Goods Machine Setters, Operators, and Tenders"
+,519197,,519197,,519197,,519197,,519197,,519197,,519197,,Tire Builders
+,519198,,519198,,519198,,519198,,519198,,519198,,519198,,Helpers--Production Workers
+,519199,(included in 5191XX),,,519199,(included in 5191XX; includes 513099),,,,,,,,,"Production Workers, All Other"
+,,,5191XX," (includes 519141, 519193, 519199)",,,5191XX,"(collapsed, includes 519141, 519193, 519199)",,,,,,,Other production workers including semiconductor processors and cooling and freezing equipment operators
+,,,,,,,,,5191XX,"(split, see ""Other Production Workers Including Semiconductor Processors and Cooling and Freezing Equipment Operators"")",5191XX,"(see ""Other production workers including semiconductor processors and cooling and freezing equipment operators""; includes 519141, 519193, 519199)",,,"Micellaneous Production Workers, Including Semiconductor Processors"
+,,,,,,,,,,,,,5191XX,"(split, see ""Micellaneous Production Workers, Including Semiconductor Processors"")","Miscellaneous Production Workers, Including Equipment Operators and Tenders"
+Transportation Occupations:,,,,,,,,,,,,,,,
+,531000,,531000,,531000,(includes Supervisors of Transportation and Material Moving Workers),531000,(includes Supervisors of Transportation and Material Moving Workers),531000,(includes Supervisors of Transportation and Material Moving Workers),531000,(includes Supervisors of Transportation and Material Moving Workers),,,Supervisors of Transportation and Material Moving Workers
+,,,,,,,,,,,,,531000,"(split, see 391021)",Supervisors of Transportation and Material Moving Workers
+,532010,,532010,,532010,,532010,,532010,,532010,,532010,,Aircraft Pilots and Flight Engineers
+,532020,,532020,,532020,,532020,,532020,,532020,,532020,,Air Traffic Controllers and Airfield Operations Specialists
+,,,,,,,,,532031,"(split, see 396030)",532031,(see 396030),532031,(see 396030),Flight Attendants
+,533011,(included in 5330XX),,,,,533011,,533011,,533011,,533011,,"Ambulance Drivers and Attendants, Except Emergency Medical Technicians"
+,533020,,533020,,533020,"(includes 533051, 533052, 533053)",533020,"(includes 533051, 533052, 533053)",533020,"(includes 533051, 533052, 533053)",533020,"(includes 533051, 533052, 533053)",,,Bus Drivers
+,,,,,,,,,,,,,533051,"(split, see 533020)","Bus Drivers, School"
+,,,,,,,,,,,,,533052,"(split, see 533020)","Bus Drivers, Transit And Intercity"
+,533030,,533030,,533030,,533030,,533030,,533030,,533030,,Driver/Sales Workers and Truck Drivers
+,533041,,533041,,533041,"(includes 533053, 533054)",533041,"(includes 533053, 533054)",533041,"(includes 533053, 533054)",533041,"(includes 533053, 533054)",,,Taxi Drivers and Chauffeurs
+,,,,,,,,,,,,,533053,"(split, see 533041)",Shuttle Drivers and Chauffeurs
+,,,,,,,,,,,,,533054,"(split, see 533041)",Taxi Drivers
+,533099,(included in 5330XX),5330XX," (includes 533011, 533099)",533099,,533099,,533099,,533099,,533099,,"Motor Vehicle Operators, All Other"
+,534010,,534010,,534010,"(includes 5340XX and ""Locomotive Engineers and Operators"")",534010,"(includes 5340XX and ""Locomotive Engineers and Operators"")",534010,"(includes 5340XX and ""Locomotive Engineers and Operators"")",534010,"(includes 5340XX and ""Locomotive Engineers and Operators"")",,,Locomotive Engineers and Operators
+,,,,,,,,,,,,,534010,"(split, see Locomotive Engineers and Operators)",Locomotive Engineers and Operators
+,534021,,534021,,534021,,534021,,534021,(included in 5340XX),,,,,"Railroad Brake, Signal, and Switch Operators"
+,534031,,534031,,534031,,534031,,534031,,534031,,534031,,Railroad Conductors and Yardmasters
+,5340XX,,5340XX,,5340XX,,5340XX,,5340XX,,5340XX,"(included in ""Other Rail Transportation Workers""; includes 534021)",,,"Subway, Streetcar, and Other Rail Transportation Workers"
+,,,,,,,,,,,,,5340XX,"(split, see 534010; collapsed, includes 534031 and 5340XX)",Other Rail Transportation Workers
+,535011,,535011,,535011,(included in 5350XX),,,,,,,,,Sailors and Marine Oilers
+,,,,,,,5350XX,"(collapsed, includes 535011, 535031)",5350XX,"(includes 535011, 535031)",5350XX,"(includes 535011, 535031)",5350XX,"(includes 535011, 535031)","Sailors and marine oilers, and ship engineers"
+,535020,,535020,,535020,,535020,,535020,,535020,,535020,,Ship and Boat Captains and Operators
+,535031,,535031,,535031,(included in 5350XX),,,,,,,,,Ship Engineers
+,536011,(included in 5360XX),,,536011,(included in 5360XX),,,,,,,,,Bridge and Lock Tenders
+,536021,,536021,,536021,,536021,,536021,,536021,,536021,,Parking Lot Attendants
+,536031,,536031,,536031,"(includes ""Automotive and Watercraft Service Attendants"" and ""Transportation Service Attendants"")",536031,"(includes ""Automotive and Watercraft Service Attendants"" and ""Transportation Service Attendants"")",,,,,,,Service Station Attendants
+,,,,,,,,,536031,"(title change, see Service Station Attendants)",536031,(see Service Station Attendants),,,Automotive and Watercraft Service Attendants
+,,,,,,,,,,,,,536030,"(title and code change, see 536031)",Transportation Service Attendants
+,536051,,536051,,536051,,536051,,536051,,536051,,536051,,Transportation Inspectors
+,,,,,,,,,536061,"(split, see 396030; includes Passenger Attendants)",536061,(see 396030; includes Passenger Attendants),,,"Transportation Attendants, Except Flight Attendants"
+,,,,,,,,,,,,,536061,"(title change, see ""Transportation Attendants, Except Flight Attendants; see 396030)",Passenger Attendants
+,5360XX,(included in 5360XX),,,5360XX,(included in Miscellaneous transportation workers including bridge and lock tenders and traffic technicians),,,,,,,,,Other transportation workers
+,,,5360XX," (includes 536011, 5360XX)",,,5360XX,"(collapsed, includes 536011 and ""Other transportation workers"")",5360XX,"(includes 536011 and ""Other transportation workers"")",5360XX,"(includes 536011 and ""Other transportation workers"")",,,Miscellaneous transportation workers including bridge and lock tenders and traffic technicians
+,,,,,,,,,,,,,5360XX,"(title change, see ""Miscellaneous transportation workers including bridge and lock tenders and traffic technicians""; includes 536011)",Other transportation workers
+Material Moving Occupations:,,,,,,,,,,,,,,,
+,537011,(included in 537XXX),,,537011,(included in 5370XX),,,,,,,,,Conveyor Operators and Tenders
+,537021,,537021,,537021,,537021,,537021,,537021,,537021,,Crane and Tower Operators
+,537030,,537030,,537030,"(includes 475040, 5370XX, 5371XX)",537030,"(includes 475040, 5370XX, 5371XX)",537030,"(includes 475040, 5370XX, 5371XX)",537030,"(includes 475040, 5370XX, 5371XX)",,,"Dredge, Excavating, and Loading Machine Operators"
+,537041,,537041,,537041,(included in 5370XX),,,,,,,,,Hoist and Winch Operators
+,,,,,,,5370XX,"(collapsed, includes 537011, 537041)",5370XX,"(includes 537011, 537041)",5370XX,"(includes 537011, 537041)",,,"Conveyor operators and tenders, and hoist and winch operators"
+,,,,,,,,,,,,,5370XX,"(code change, see 537011; split, see 537030; title change, see Conveyor operators and tenders, and hoist and winch operators)","Conveyor, Dredge, And Hoist And Winch Operators"
+,537051,,537051,,537051,,537051,,537051,,537051,,537051,,Industrial Truck and Tractor Operators
+,537061,,537061,,537061,,537061,,537061,,537061,,537061,,Cleaners of Vehicles and Equipment
+,537062,,537062,,537062,,537062,,537062,,537062,,537062,,"Laborers and Freight, Stock, and Material Movers, Hand"
+,537063,,537063,,537063,,537063,,537063,,537063,,537063,,Machine Feeders and Offbearers
+,537064,,537064,,537064,,537064,,537064,,537064,,537064,,"Packers and Packagers, Hand"
+,,,,,,,,,,,,,537065,"(title and code change, see 435081)",Stockers And Order Fillers
+,537070,,537070,,537070,,537070,,537070,,537070,,537070,,Pumping Station Operators
+,537081,,537081,,537081,,537081,,537081,,537081,,537081,,Refuse and Recyclable Material Collectors
+,537111,(included in 537XXX),,,537111,(included in 5371XX),,,,,,,,,Shuttle Car Operators
+,537121,(included in 537XXX),,,537121,(included in 5371XX),,,,,,,,,"Tank Car, Truck, and Ship Loaders"
+,537199,(included in 537XXX),,,537199,(included in 5371XX),,,,,,,,,"Material Moving Workers, All Other"
+,,,537XXX," (includes 537011, 537111, 537121, 537199)",,,5371XX,"(collapsed, includes 537111, 537121, 537199)",5371XX,"(includes 537111, 537121, 537199)",5371XX,"(includes 537111, 537121, 537199)",,,"Miscellaneous material moving workers including shuttle car operators, and tank car, truck, and ship loaders"
+,,,,,,,,,,,,,5371XX,"(collapsed, includes Miscellaneous material moving workers including shuttle car operators, and tank car, truck, and ship loaders; split, see 537030)",Other Material Moving Workers
+Military Specific Occupations:,,,,,,,,,,,,,,,
+,551000,,551010,,551010,,551010,,551010,,551010,,551010,,Military Officer Special and Tactical Operations Leaders
+,552000,,552010,,552010,,552010,,552010,,552010,,552010,,First-Line Enlisted Military Supervisors
+,553000,,553010,,553010,,553010,,553010,,553010,,553010,,Military Enlisted Tactical Operations and Air/Weapons Specialists and Crew Members
+,559830,,559830,,559830,,559830,,559830,,559830,,559830,,"Military, Rank Not Specified"
+Unemployed:,,,,,,,,,,,,,,,
+,559920,,559920,,999920,,999920,,999920,,999920,,999920,,"Unemployed, with No Work Experience in the Last 5 Years or Earlier or Never Worked"
