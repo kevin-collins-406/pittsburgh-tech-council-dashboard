@@ -13,6 +13,10 @@
 App/*.rds
 App/rsconnect/
 
+# --- Raw / Large Data Files ---
+# ACS microdata (large, sensitive, not for version control)
+Data/ACS/
+
 # --- OS & Editor Junk ---
 .DS_Store
 Thumbs.db
@@ -25,3 +29,4 @@ desktop.ini
 secrets.R
 *_secret*
 *_key*
+.positai
